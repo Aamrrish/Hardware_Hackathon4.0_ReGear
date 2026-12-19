@@ -146,10 +146,9 @@ Small DC geared motors (such as ubiquitous yellow **VIGOR BO** gearbox motors us
 
 ---
 
-## 8. Demo Video (1–2 min)
+## 8. Demo Video
 
-> **Before final submission:** Add your 1–2 min demo walkthrough link below (and/or upload to [`media/demo/`](media/demo/)):
-- **Demo Video Link:** *(Paste your YouTube / Shorts / Drive demo link here)*
+- **Demo Walkthrough Video:** [`media/demo/ReGear-Demo.mp4`](media/demo/ReGear-Demo.mp4) (`15.4 MB` — click to view/download directly from the repository)
 
 ---
 
