@@ -6,7 +6,7 @@ Updated 17 December 2026 (IST) · PCB Cupid Hardware Hackathon 4.0 · Linux / Ki
 
 **Rev E is the current two-layer carrier.** Schematic, routing, library checks, manufacturing exports and stock reconciliation are complete in the project directory. The recorded all-severity KiCad reports show zero ERC errors or warnings, zero DRC violations, zero unconnected pads and zero footprint parity errors. **Physical fit, actual power headroom, boot behaviour and loaded motion still need evidence.** No approval to order or claim a tested robot follows from those reports.
 
-> **Prompt for the next AI**  
+> **Engineering Handoff Note**  
 > Read this full handoff and the newest project reports before changing anything. Continue from the next unresolved check. Preserve the user's inventory cap and Rev E wiring. Explain critical uncertainties and ask before making a critical design assumption. Work schematic first, then layout, verification and exports. Never silence a genuine violation to get a clean report. After each completed process refresh this summary, affected tables, risks and next steps, then append a dated checkpoint with evidence and remaining work. Keep all earlier history.
 
 This file can be shared alone for context. For engineering changes also share the **entire ReGearArm directory**, including local libraries, tables, build sources, reports and exports. Paths below are relative to that directory unless stated otherwise. Check that both KiCad title blocks and board silkscreen say Rev E. Resolve any mismatch between files and this document before using the outputs.

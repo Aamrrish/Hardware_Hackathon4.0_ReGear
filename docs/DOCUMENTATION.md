@@ -1,30 +1,57 @@
 # ReGear (R7) — Technical Documentation
 
-Complete engineering reference for **ReGear (R7) — Automatic Assembler & Disassembler** (Team LAZARUS / Team 25 · ReGear R7 mechanical platform + Rev E ESP32-C3 carrier PCB + R7-Hour1/R7-Studio software).
+Complete engineering documentation for **ReGear (R7) — Automatic Assembler & Disassembler** (**Team LAZARUS / Team 25** · *PCB Cupid Hardware Hackathon 4.0*).
 
 ---
 
-## 1. Mechanical Fabrication Files
+## 1. Team LAZARUS (Team 25) — Member Contributions
 
-### 1.1 Laser-Cut Parts (`3.0 mm` Sheet)
-- **Primary File:** [`mechanical/dxf/Team_25.dxf`](../mechanical/dxf/Team_25.dxf)
-- **Sheet Size:** `887.94 × 437.50 mm` (LightBurn red cut layer `00`, see [`docs/previews/laser-sheet-lightburn.jpeg`](previews/laser-sheet-lightburn.jpeg))
-- **Contours:** `137` outer contours total:
-  - **`122 / 122`** matched 1-to-1 against all laser-cut STEP parts (uniform `3.00 mm` thickness).
-  - **`15`** extra/spare sheet cuts (`4× 5×14`, `4× 7×14`, `1× 12×12`, `2× 10×22`, `4× 18×34 mm`).
-- **Archive:** Earlier split sheets (`TEAM25_1.dxf`, `TEAM25_2.dxf`) are preserved in `mechanical/dxf/archive/`.
+| Team Member | Engineering Responsibilities |
+| :--- | :--- |
+| **Aamrrish G R** | Overall system architecture, 168-part mechanical CAD (`ReGear-R7-Full-Assembly.step`), laser-cut nesting (`Team_25.dxf`), custom 30 mm 18T stepper gear redesign (`team25_yaw_18T_stepper_30mm.stl`), interactive 3D assembly viewer (`assembly.html`), and technical documentation |
+| **Paramjeeth** | Custom 2-layer KiCad 9.0.9 carrier PCB (`ReGearArm Rev E`), schematic & layout capture, ERC/DRC sign-off, Gerber/drill fabrication package, power regulation & hardware assembly |
+| **Hashim Farook** | Embedded firmware development (`GLYPH ESP32-C3`, `R7Controller.ino`), FirmGen firmware workflow, actuator scheduling, limit/tool-ID switch interfacing, and bench calibration |
+| **Vibodh Ramanan** | Host control software & offline 3D simulator (`R7-Hour1` / `R7-Studio`), mechanical fabrication (laser cutting, 3D printing, precision gluing & alignment), workcell verification, and demo execution |
 
-### 1.2 3D-Printed Parts (STL)
-| File | Pieces | Purpose |
+---
+
+## 2. Industrial & Engineering Applications
+
+ReGear (R7) is engineered as a scalable desktop prototype for next-generation **automated micro-manufacturing and dark-factory production**:
+
+1. **Dark Factory (Lights-Out) Manufacturing:** Deterministic step-sequenced assembly and fastening designed for continuous, minimally supervised operation with automated tool exchange and fault-safe stop logic.
+2. **Automated End-of-Line Testing & Inspection:** Rigidly clamped, indexed test fixtures (`H01–H04`, `H11`) combined with home, seat, and tool-ID switches enable repeatable loading, mechanical actuation, and functional testing inside a single station.
+3. **Precision Automated Disassembly & Reassembly:** Executes repeatable screw removal, housing separation, internal gear extraction/insertion, cover replacement, and re-fastening without manual re-fixturing.
+4. **High-Efficiency, Compact Footprint:** Fits the entire 4-bar parallel robotic arm, yaw turntable, twin angled tool docks, dual motor jigs, screw tray, and gear nest into **`370 × 320 × 205 mm`**, maximizing output per square meter compared to conventional industrial cells.
+5. **Circular Electronics Remanufacturing:** Automates gearbox refurbishment on low-cost geared motors and modular assemblies, turning high-volume e-waste into reusable components.
+
+---
+
+## 3. Mechanical Design & Fabrication Files
+
+### 3.1 Kinematics & Workcell Envelope
+- **Overall Assembled Footprint:** `370 mm (W) × 320 mm (D) × 204.5 mm (H)` (centered on `A01` work deck).
+- **Yaw Axis (Stage B):** `28BYJ-48` stepper driving an `18T → 72T` (`4:1`) gear reduction (`~16,384` half-steps per revolution, `~0.022°` nominal angular resolution; `~0.066 mm` arc step at `173 mm` tip radius).
+- **Lift Axis (Stage C–D):** `MG995` high-torque servo driving an `18T → 36T` (`2:1`) lift sector coupled to a `170 mm` **4-bar parallel linkage** that keeps the wrist plate level throughout vertical travel.
+- **Wrist / Spindle Axis (Stage E–F):** `28BYJ-48` stepper (`~4,096` half-steps/rev) driving a `P08` T-key coupler that rotates the hex driver bit or actuates the `P10` cam inside the spring-return gripper.
+
+### 3.2 Laser-Cut Parts (`3.0 mm` Sheet)
+- **Final Production Sheet:** [`mechanical/dxf/Team_25.dxf`](../mechanical/dxf/Team_25.dxf)
+- **Sheet Dimensions:** `887.94 × 437.50 mm` (LightBurn cut layer `00`, see [`docs/previews/laser-sheet-lightburn.jpeg`](previews/laser-sheet-lightburn.jpeg))
+- **Contour Reconciliation:** `137` outer contours = **`122 / 122`** matched 1-to-1 against all laser-cut STEP parts (uniform `3.00 mm` thickness) + **`15`** spare/extra cuts (`4× 5×14`, `4× 7×14`, `1× 12×12`, `2× 10×22`, `4× 18×34 mm`).
+- **Archive:** Earlier split sheets (`TEAM25_1.dxf`, `TEAM25_2.dxf`) are retained in `mechanical/dxf/archive/`.
+
+### 3.3 3D-Printed Parts (STL)
+| File | Pieces | Engineering Specification |
 | :--- | :---: | :--- |
-| [`TEAM25_1.stl`](../mechanical/stl/TEAM25_1.stl) | 12 | Core PLA mechanical parts (`P01–P13` plate 1, including `P03` 18T horn pinion) |
-| [`TEAM25_2.stl`](../mechanical/stl/TEAM25_2.stl) | 13 | Core PLA mechanical parts (`P01–P13` plate 2, including `P01` 18T yaw pinion & `P02` kingpin) |
-| [`TEAM25_missing_3mm.stl`](../mechanical/stl/TEAM25_missing_3mm.stl) | 43 | Re-printed small `3.0 mm` laser parts: **32** matched to STEP (`4× F01`, `2× F02`, `2× F04`, `2× F05`, `2× F08`, `2× F11`, `2× G03`, `3× G04`, `12× G05`, `1× H03`) + **11** extra small pieces |
-| [`team25_yaw_18T_stepper_30mm.stl`](../mechanical/stl/team25_yaw_18T_stepper_30mm.stl) | 1 | **Redesigned 30 mm 18T Stepper Gear** — combines `P03`'s exact outer 18T gear profile (`29.879 × 29.991 × 9.000 mm`) with `P01`'s exact centered `28BYJ-48` double-flat D-shaft slot (`5.260 × 3.280 mm`), removing the servo bore and side screw holes. Verified watertight (`2,768` faces, `4,801.56 mm³`). |
+| [`TEAM25_1.stl`](../mechanical/stl/TEAM25_1.stl) | 12 | PLA mechanical parts (`P01–P13` plate 1, including `P03` 18T horn pinion) |
+| [`TEAM25_2.stl`](../mechanical/stl/TEAM25_2.stl) | 13 | PLA mechanical parts (`P01–P13` plate 2, including `P01` 18T yaw pinion & `P02` kingpin) |
+| [`TEAM25_missing_3mm.stl`](../mechanical/stl/TEAM25_missing_3mm.stl) | 43 | Re-printed small `3.0 mm` parts: **32** matched to STEP (`4× F01`, `2× F02`, `2× F04`, `2× F05`, `2× F08`, `2× F11`, `2× G03`, `3× G04`, `12× G05`, `1× H03`) + **11** extra small pieces |
+| [`team25_yaw_18T_stepper_30mm.stl`](../mechanical/stl/team25_yaw_18T_stepper_30mm.stl) | 1 | **Custom 30 mm 18T Stepper Gear** — combines `P03`'s exact 18T outer profile (`29.879 × 29.991 × 9.000 mm`) with `P01`'s centered `28BYJ-48` double-flat D-shaft slot (`5.260 × 3.280 mm`). Watertight manifold (`2,768` faces, `4,801.56 mm³`). |
 
-### 1.3 Subassembly Breakdown (`168` STEP Parts)
+### 3.4 Subassembly Breakdown (`168` STEP Parts)
 - **Stage A — Base & Work Deck (6 pcs):** `A01` work deck (`370 × 320 × 3 mm`), `A02` ribs (×2), `A03` cross braces (×3).
-- **Stage B — Pedestal & Yaw Turntable (17 pcs):** `B01–B05` pedestal/motor shelf, `28BYJ-48` yaw stepper, `P01` 18T pinion (or redesigned `30 mm` stepper gear), `P02` kingpin, `B06` laminated 72T yaw gear (×2), `B07` rotor, `B08` kingpin cap.
+- **Stage B — Pedestal & Yaw Turntable (17 pcs):** `B01–B05` pedestal/motor shelf, `28BYJ-48` yaw stepper, `P01` / redesigned `30 mm` 18T pinion, `P02` kingpin, `B06` laminated 72T yaw gear (×2), `B07` rotor, `B08` kingpin cap.
 - **Stage C — Shoulder Mast & Lift Drive (13 pcs):** `C01–C04` mast cheeks/bridges/foot ties, `MG995` lift servo + horn, `P03` 18T horn pinion, `C05` 3-layer laminated 36T lift sector gear.
 - **Stage D — 4-Bar Parallel Linkage (28 pcs):** `D01/D03` upper box beam, `D02/D04` lower box beam, `P04/P05` pivot rivets, `P06/P07` bearing sleeves, `D05` lock collars (×8).
 - **Stage E — Wrist & Tool Coupler (8 pcs):** `E01–E03` wrist cheeks/shelf/tie, `28BYJ-48` wrist stepper, `P08` T-key coupler.
@@ -34,9 +61,9 @@ Complete engineering reference for **ReGear (R7) — Automatic Assembler & Disas
 
 ---
 
-## 2. Physical Assembly Order & Feasibility Notes
+## 4. Physical Assembly Order & Feasibility Audit
 
-Before gluing, review the **6 physical traps** identified during the CAD feasibility audit (also embedded in [`mechanical/assembly-viewer/assembly.html`](../mechanical/assembly-viewer/assembly.html) under the **Order** and **Glue** tabs):
+Six critical physical-assembly traps were identified and resolved in the build sequence (embedded interactively in [`mechanical/assembly-viewer/assembly.html`](../mechanical/assembly-viewer/assembly.html) under the **Order** and **Glue** tabs):
 
 1. **Yaw Stepper Clearance Trap (`B04/B05/28BYJ-48`):** Only `2.5 mm` exists below the stepper once glued to `A01`. Bolt the `28BYJ-48` + pinion to `B04` **before** gluing `B04/B05` legs to the deck.
 2. **Trapped Gripper Jaws & Springs (`P10/F06/F07/F09–F11`):** Seat `P10` cam, both sliding jaws, and both return springs and verify smooth travel **before** gluing `F09/F10/F11` keeper windows.
@@ -47,11 +74,11 @@ Before gluing, review the **6 physical traps** identified during the CAD feasibi
 
 ---
 
-## 3. PCB Design & Fabrication (`ReGearArm Rev E`)
+## 5. PCB Design & Fabrication (`ReGearArm Rev E`)
 
-- **Dimensions:** `86 × 62 mm`, 2-layer FR-4, `1.6 mm` thickness, `1 oz` copper per side, four `3.2 mm` unplated M3 mounting holes (`78 × 54 mm` centers).
-- **Fabrication Package:** Upload [`pcb/gerbers/ReGearArm-RevE-Gerbers.zip`](../pcb/gerbers/ReGearArm-RevE-Gerbers.zip) directly to your PCB fabricator. No stencil or SMD assembly required (all through-hole hand assembly from kit stock).
-- **Design Rule Verification:** `0` ERC errors/warnings, `0` DRC violations, `0` unconnected pads (see [`pcb/reports/ERC.txt`](../pcb/reports/ERC.txt) and [`pcb/reports/DRC.txt`](../pcb/reports/DRC.txt)).
+- **Board Spec:** `86 × 62 mm`, 2-layer FR-4, `1.6 mm` thickness, `1 oz` copper per side, four `3.2 mm` unplated M3 mounting holes (`78 × 54 mm` centers).
+- **Fabrication Package:** [`pcb/gerbers/ReGearArm-RevE-Gerbers.zip`](../pcb/gerbers/ReGearArm-RevE-Gerbers.zip) (no stencil or SMD assembly required; all through-hole hand assembly).
+- **Verification:** `0` ERC errors/warnings, `0` DRC violations, `0` unconnected pads (see [`pcb/reports/ERC.txt`](../pcb/reports/ERC.txt) and [`pcb/reports/DRC.txt`](../pcb/reports/DRC.txt)).
 
 ### Pinout Summary (`GLYPH ESP32-C3`)
 | Header | Function | ESP32-C3 GPIOs | Notes |
@@ -71,9 +98,10 @@ For complete assembly, resistor tables, and power safety checks, see [`pcb/READM
 
 ---
 
-## 4. Software & Firmware
+## 6. Software & Firmware Architecture
 
-- **`software/R7-Hour1/`:** Primary commissioning console, offline 3D WebGL simulator (`http://127.0.0.1:8767/`), automated workcell demo (`workcell.py`), unit tests (`tests/`), and Arduino C++ firmware (`firmware/R7Controller/`).
+- **`software/R7-Hour1/`:** Commissioning console, offline 3D WebGL simulator (`http://127.0.0.1:8767/`), automated workcell demo (`workcell.py`), unit test suite (`tests/`), and Arduino C++ firmware (`firmware/R7Controller/`).
   - *Security note:* `LocalKeys.h` (local Wi-Fi credentials) and compiled `.bin`/`.elf` outputs are excluded via `.gitignore` and generated locally when running `build_firmware.py`.
 - **`software/R7-Studio/`:** Companion studio server (`server.py`, `engine.py`) and controller sketch.
-- **`software/R7-roadmap/`:** Reachability study (`reach.html`), trial logs (`trials.csv`), and ROS 2 roadmap (`ROS2.md`).
+- **`software/R7-roadmap/`:** Reachability study (`reach.html`), trial logs (`trials.csv`), and ROS 2 integration plan (`ROS2.md`).
+- **`firmgen/chat-export/FirmGen-Chat-Export.html`:** Full exported FirmGen firmware session.
