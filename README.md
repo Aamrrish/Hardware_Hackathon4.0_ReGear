@@ -162,7 +162,7 @@ ReGear (R7) is built around the core requirements of modern **smart manufacturin
 | ![PCB Top](docs/previews/pcb-top.png) | ![Laser Sheet](docs/previews/laser-sheet-lightburn.jpeg) | ![Full Assembly](docs/previews/assembly/verify-step-168.png) |
 
 ### Presentation Deck
-- **Pitch Deck (`.pptx`):** [`ReGear_R7_Presentation.pptx`](ReGear_R7_Presentation.pptx)
+- **Pitch Deck (`.pptx`):** [`ReGear_R7_Pitch.pptx`](ReGear_R7_Pitch.pptx) *(9-slide visual pitch deck)*
 
 ---
 
