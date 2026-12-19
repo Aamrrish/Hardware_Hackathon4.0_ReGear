@@ -1,0 +1,1 @@
+{"name":"regear-r7-studio","private":true,"scripts":{"build":"esbuild src/app.js --bundle --minify --outfile=web/studio.js"},"dependencies":{"three":"0.176.0"},"devDependencies":{"esbuild":"0.25.5","playwright-core":"1.55.0"}}

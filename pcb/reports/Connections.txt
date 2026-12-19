@@ -1,0 +1,29 @@
+Confirmed 133 horizontal, vertical or 45 degree segments and 24 vias. All via nets match original assignments.
+Number of routable nets 22
+Compared 83 numbered pads with the source pin assignments, including intentionally unused contacts.
+Total routed lengths by net and width (mm)
+A1          0.25    15.00
+A2          0.25    18.59
+A3          0.25    24.67
+A4          0.25    68.54
+AUX         0.25    47.17
+B1          0.25    65.40
+B2          0.25    43.50
+B3          0.25    49.75
+B4          0.25    80.23
+C3_5V       0.80    42.71
+HOME_A      0.25    15.32
+HOME_Z      0.25    16.11
+ID          0.25    67.14
+LIFT        0.25    53.69
+SEAT        0.25    62.59
+SPARE       0.25    76.02
+SW_A        0.25     7.00
+SW_Z        0.25     7.75
+TX21        0.25    34.50
+V3V3        0.40    78.70
+VM5         0.90     4.79
+VM5         1.40    24.74
+VM5         1.80     9.21
+VM5         2.20    27.57
+VM5         2.40    40.75

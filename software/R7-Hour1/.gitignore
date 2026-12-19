@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+.tools/
+__pycache__/
+*.pyc
+ros/.pixi/
+firmware/R7Controller/LocalKeys.h
+build/
+*.log
+
+routines.sqlite3*

@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R7 · Reach worksheet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#18332f;font:16px/1.5 system-ui}main{max-width:870px;margin:4% auto;padding:20px}header{font:600 12px monospace;letter-spacing:2px;color:#276957}h1{font-size:clamp(28px,5vw,44px);line-height:1.12;letter-spacing:-.04em;margin:14px 0}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}label{font-size:14px;font-weight:600}input,button{font:inherit;border:1px solid #aac0b6;border-radius:6px;padding:9px;background:white;color:inherit}input{display:block;width:100%;margin-top:5px;font:18px monospace}button{cursor:pointer;align-self:end}section{background:#153d37;color:#fafff4;border-radius:12px;margin:24px 0;padding:22px}strong{font-size:clamp(22px,4vw,34px)}small{display:block;color:#c1dbd1}svg{width:100%;display:block;margin-top:12px}a{color:#106959}p{max-width:75ch}#detail{margin-bottom:0}footer{font-size:14px;color:#415a52}</style>
+<main><header>LAZARUS &nbsp; / &nbsp; REGEAR R7 &nbsp; / &nbsp; 01</header><h1>Will the driver reach the screw?</h1>
+<p>Use millimetres. Measure heights above the deck and radii from the yaw axis. Defaults come from the R7 model and an assumed driver seating depth. The 5 mm approach is an example.</p>
+<form id="inputs"><label>Level bit tip height<input id="level" type="number" value="40" step="any" required></label><label>Screw head height<input id="head" type="number" value="24.2" step="any" required></label><label>Screw centre radius<input id="radius" type="number" value="152.118" min="0" step="any" required></label><label>Approach above screw<input id="rise" type="number" value="5" min="0" step="any" required></label><label>Link length<input id="lengthMm" type="number" value="170" min="0.01" step="any" required></label><label>Net radial offset<input id="offset" type="number" value="4" step="any" required></label><button type="reset">Restore CAD defaults</button></form>
+<section aria-live="polite"><small>Predicted offset at contact</small><strong id="result"></strong><svg viewBox="0 0 540 122" role="img" aria-label="Screw and tool radii in millimetres" id="plot"></svg><p id="detail"></p></section>
+<p><b>Check before moving.</b> Compare the full approach and retreat on a supported, unpowered mock-up. A matching radius alone cannot prove reach, alignment or clearance. Never use these values as motor settings.</p><footer>Ideal four-bar model, near-horizontal branch. Radius = offset + √(link length² − height change²). The model omits joint limits, play, collisions and flex. This offline worksheet has no hardware connection. <a href="ROADMAP.md">Read the plan</a></footer></main>
+<script>
+const el=id=>document.getElementById(id), form=el('inputs');
+function update(){
+const [h,y,r,a,l,b]=Array.from(form.querySelectorAll('input'),e=>e.valueAsNumber),plot=el('plot');
+plot.innerHTML='';el('detail').textContent='';
+if(!form.checkValidity()){el('result').textContent='Enter valid measurements';return}
+const reach=v=>b+Math.sqrt(l*l-(v-h)**2),tip=reach(y),start=reach(y+a);
+if(![tip,start].every(v=>Number.isFinite(v)&&v>=0)){el('result').textContent='Outside this model’s range';return}
+const d=tip-r,fmt=n=>n.toFixed(2);
+el('result').textContent= Math.abs(d)<.005?'Within 0.01 mm in this model':fmt(Math.abs(d))+' mm too far '+(d>0?'out':'in');
+let max=Math.max(1,start,tip,r);
+plot.innerHTML=[['Screw',r,'#ffc17c'],['Bit at contact',tip,'#8be3c4'],['Bit above',start,'#b9cbed']].map(([name,v,color],i)=>'<g transform="translate(0 '+(i*39+19)+')"><text y="6" fill="white" font-size="17">'+name+'</text><path d="M126 0H426" stroke="#365951" stroke-width="10"/><path d="M126 0h'+300*v/max+'" stroke="'+color+'" stroke-width="10"/><text x="538" y="6" text-anchor="end" fill="'+color+'" font-size="17">'+fmt(v)+' mm</text></g>').join('');
+const peak=y<=h&&h<=y+a?b+l:Math.max(tip,start);
+el('detail').textContent='During the final '+fmt(a)+' mm of descent, the predicted radial span is '+fmt(peak-Math.min(start,tip))+' mm. Check the available bit clearance through the entire stroke.';
+}
+form.oninput=update;form.onreset=()=>requestAnimationFrame(update);form.onsubmit=e=>e.preventDefault();update();
+</script></html>

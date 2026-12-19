@@ -1,0 +1,7 @@
+GD001 PASS • 28 rotated pad centers, drill sizes, organiser pin numbers and carrier nets
+J4 PASS • left to right +5 V, IN1, IN2, IN3, IN4, GND • VM5 A1 A2 A3 A4 GND
+J5 PASS • left to right +5 V, IN1, IN2, IN3, IN4, GND • VM5 B1 B2 B3 B4 GND
+All 27 footprints accounted for. 1 socketed GD001, 11 male header cuts (33 pins), 2 radial capacitors, 8 axial resistors, 1 pair of wire pads and 4 M3 holes.
+Zero onboard motor drivers, buck modules, diodes, other semiconductors or SMD parts. No additional component footprints.
+22 assembly anchors. U1 represents the two socket rows together. Header stock and off-board wiring require a physical check.
+All eight resistor nets verified. One 10 kΩ series part per home switch and one 10 kΩ pull-up per seat and ID switch. R2 and R4 absent.

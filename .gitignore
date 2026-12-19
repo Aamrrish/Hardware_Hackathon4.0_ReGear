@@ -1,0 +1,32 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pixi/
+.tools/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Firmware secrets & build artifacts
+LocalKeys.h
+firmware/**/build/
+build/
+*.elf
+*.map
+*.bin
+routines.sqlite3
+
+# KiCad lock & backup files
+*.lck
+~*
+*-backups/
+fp-info-cache

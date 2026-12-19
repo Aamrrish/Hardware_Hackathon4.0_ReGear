@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ReGear") (type "KiCad") (uri "${KIPRJMOD}/libs/ReGear.pretty") (options "") (descr "ReGearArm project"))
+  (lib (name "pcbcupid_footprint") (type "KiCad") (uri "${KIPRJMOD}/libs/pcbcupid_footprint.pretty") (options "") (descr "PCB Cupid organiser library"))
+)

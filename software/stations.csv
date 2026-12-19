@@ -1,0 +1,10 @@
+station,base_half_steps_from_home,lift_clearance_us,lift_work_us,tool_required,expected_id,spindle_half_steps,verified,notes
+park,,,,,,,no,
+driver_dock,,,,,,,no,
+gripper_dock,,,,,,,no,
+screw_1,,,,,,,no,
+lid_pickup,,,,,,,no,
+lid_park,,,,,,,no,
+gearbox_gear,,,,,,,no,
+worn_nest,,,,,,,no,
+donor_nest,,,,,,,no,

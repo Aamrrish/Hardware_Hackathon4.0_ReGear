@@ -1,0 +1,8438 @@
+{
+  "totalParts": 168,
+  "totalTriangles": 63204,
+  "catCounts": {
+    "laser": 122,
+    "print": 25,
+    "ref": 21
+  },
+  "groupCounts": {
+    "A": 6,
+    "B": 17,
+    "C": 13,
+    "D": 28,
+    "E": 8,
+    "F": 27,
+    "G": 38,
+    "H": 31
+  },
+  "thicknessHist": {
+    "3.00": 116,
+    "17.68": 2,
+    "6.78": 4
+  },
+  "bounds": {
+    "min": [
+      -160,
+      0,
+      -185.91
+    ],
+    "max": [
+      160,
+      204.48,
+      185.91
+    ]
+  },
+  "parts": [
+    {
+      "index": 0,
+      "code": "A01",
+      "name": "A01 work deck",
+      "group": "A",
+      "category": "laser",
+      "bbox": [
+        -160,
+        16,
+        -184.093,
+        160,
+        19,
+        185.907
+      ],
+      "size": [
+        320,
+        3,
+        370
+      ],
+      "sortedDims": [
+        3,
+        320,
+        370
+      ],
+      "centroid": [
+        0,
+        17.5,
+        0.907
+      ],
+      "volume": 348932.23,
+      "vertCount": 12948,
+      "triCount": 9524,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        4.69,
+        -12.23,
+        0
+      ],
+      "mesh": {
+        "posOffset": 0,
+        "normOffset": 77688,
+        "idxOffset": 116532,
+        "idxCount": 28572,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 1,
+      "code": "A02",
+      "name": "A02 rib",
+      "group": "A",
+      "category": "laser",
+      "bbox": [
+        -150,
+        0,
+        157.907,
+        150,
+        16,
+        160.907
+      ],
+      "size": [
+        300,
+        16,
+        3
+      ],
+      "sortedDims": [
+        3,
+        16,
+        300
+      ],
+      "centroid": [
+        0,
+        8,
+        159.407
+      ],
+      "volume": 14397.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        -80,
+        0
+      ],
+      "explodeVec": [
+        4.69,
+        -15.55,
+        71.33
+      ],
+      "mesh": {
+        "posOffset": 173676,
+        "normOffset": 174540,
+        "idxOffset": 174972,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 2,
+      "code": "A02",
+      "name": "A02 rib",
+      "group": "A",
+      "category": "laser",
+      "bbox": [
+        -150,
+        0,
+        -159.093,
+        150,
+        16,
+        -156.093
+      ],
+      "size": [
+        300,
+        16,
+        3
+      ],
+      "sortedDims": [
+        3,
+        16,
+        300
+      ],
+      "centroid": [
+        0,
+        8,
+        -157.593
+      ],
+      "volume": 14397.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        -80,
+        0
+      ],
+      "explodeVec": [
+        4.69,
+        -15.55,
+        -71.33
+      ],
+      "mesh": {
+        "posOffset": 175524,
+        "normOffset": 176388,
+        "idxOffset": 176820,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 3,
+      "code": "A03",
+      "name": "A03 brace",
+      "group": "A",
+      "category": "laser",
+      "bbox": [
+        -137,
+        0,
+        -156.093,
+        -134,
+        16,
+        157.907
+      ],
+      "size": [
+        3,
+        16,
+        314
+      ],
+      "sortedDims": [
+        3,
+        16,
+        314
+      ],
+      "centroid": [
+        -135.5,
+        8,
+        0.907
+      ],
+      "volume": 15069.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        -80,
+        0
+      ],
+      "explodeVec": [
+        -56.29,
+        -15.55,
+        0
+      ],
+      "mesh": {
+        "posOffset": 177372,
+        "normOffset": 178236,
+        "idxOffset": 178668,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 4,
+      "code": "A03",
+      "name": "A03 brace",
+      "group": "A",
+      "category": "laser",
+      "bbox": [
+        -60,
+        0,
+        -156.093,
+        -57,
+        16,
+        157.907
+      ],
+      "size": [
+        3,
+        16,
+        314
+      ],
+      "sortedDims": [
+        3,
+        16,
+        314
+      ],
+      "centroid": [
+        -58.5,
+        8,
+        0.907
+      ],
+      "volume": 15069.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        -80,
+        0
+      ],
+      "explodeVec": [
+        -21.64,
+        -15.55,
+        0
+      ],
+      "mesh": {
+        "posOffset": 179220,
+        "normOffset": 180084,
+        "idxOffset": 180516,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 5,
+      "code": "A03",
+      "name": "A03 brace",
+      "group": "A",
+      "category": "laser",
+      "bbox": [
+        130,
+        0,
+        -156.093,
+        133,
+        16,
+        157.907
+      ],
+      "size": [
+        3,
+        16,
+        314
+      ],
+      "sortedDims": [
+        3,
+        16,
+        314
+      ],
+      "centroid": [
+        131.5,
+        8,
+        0.907
+      ],
+      "volume": 15069.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        -80,
+        0
+      ],
+      "explodeVec": [
+        63.86,
+        -15.55,
+        0
+      ],
+      "mesh": {
+        "posOffset": 181068,
+        "normOffset": 181932,
+        "idxOffset": 182364,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 6,
+      "code": "B01",
+      "name": "B01 pedestal wall",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -82.5,
+        19,
+        13.907,
+        -37.5,
+        41,
+        16.907
+      ],
+      "size": [
+        45,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        45
+      ],
+      "centroid": [
+        -60,
+        30,
+        15.407
+      ],
+      "volume": 2970,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        51.56,
+        6.53
+      ],
+      "mesh": {
+        "posOffset": 182916,
+        "normOffset": 183060,
+        "idxOffset": 183132,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 7,
+      "code": "B01",
+      "name": "B01 pedestal wall",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -82.5,
+        19,
+        -15.093,
+        -37.5,
+        41,
+        -12.093
+      ],
+      "size": [
+        45,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        45
+      ],
+      "centroid": [
+        -60,
+        30,
+        -13.593
+      ],
+      "volume": 2970,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        51.56,
+        -6.53
+      ],
+      "mesh": {
+        "posOffset": 183204,
+        "normOffset": 183348,
+        "idxOffset": 183420,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 8,
+      "code": "B02",
+      "name": "B02 return wall",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -81,
+        19,
+        -12.093,
+        -78,
+        41,
+        13.907
+      ],
+      "size": [
+        3,
+        22,
+        26
+      ],
+      "sortedDims": [
+        3,
+        22,
+        26
+      ],
+      "centroid": [
+        -79.5,
+        30,
+        0.907
+      ],
+      "volume": 1716,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        2.42,
+        51.56,
+        0
+      ],
+      "mesh": {
+        "posOffset": 183492,
+        "normOffset": 183636,
+        "idxOffset": 183708,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 9,
+      "code": "B02",
+      "name": "B02 return wall",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -42,
+        19,
+        -12.093,
+        -39,
+        41,
+        13.907
+      ],
+      "size": [
+        3,
+        22,
+        26
+      ],
+      "sortedDims": [
+        3,
+        22,
+        26
+      ],
+      "centroid": [
+        -40.5,
+        30,
+        0.907
+      ],
+      "volume": 1716,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        19.97,
+        51.56,
+        0
+      ],
+      "mesh": {
+        "posOffset": 183780,
+        "normOffset": 183924,
+        "idxOffset": 183996,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 10,
+      "code": "B03",
+      "name": "B03 fixed thrust pad",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -91,
+        41,
+        -30.093,
+        -29,
+        44,
+        31.907
+      ],
+      "size": [
+        62,
+        3,
+        62
+      ],
+      "sortedDims": [
+        3,
+        62,
+        62
+      ],
+      "centroid": [
+        -60,
+        42.5,
+        0.907
+      ],
+      "volume": 8773.96,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        55.94,
+        0
+      ],
+      "mesh": {
+        "posOffset": 184068,
+        "normOffset": 186948,
+        "idxOffset": 188388,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 11,
+      "code": "B04",
+      "name": "B04 yaw motor shelf",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -150,
+        41,
+        -24.093,
+        -92,
+        44,
+        25.907
+      ],
+      "size": [
+        58,
+        3,
+        50
+      ],
+      "sortedDims": [
+        3,
+        50,
+        58
+      ],
+      "centroid": [
+        -121,
+        42.5,
+        0.907
+      ],
+      "volume": 8181.25,
+      "vertCount": 672,
+      "triCount": 456,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -16.26,
+        55.94,
+        0
+      ],
+      "mesh": {
+        "posOffset": 190308,
+        "normOffset": 194340,
+        "idxOffset": 196356,
+        "idxCount": 1368,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 12,
+      "code": "B05",
+      "name": "B05 shelf leg",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -146.5,
+        19,
+        22.407,
+        -95.5,
+        41,
+        25.407
+      ],
+      "size": [
+        51,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        51
+      ],
+      "centroid": [
+        -121,
+        30,
+        23.907
+      ],
+      "volume": 3366,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -16.26,
+        51.56,
+        10.35
+      ],
+      "mesh": {
+        "posOffset": 199092,
+        "normOffset": 199236,
+        "idxOffset": 199308,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 13,
+      "code": "B05",
+      "name": "B05 shelf leg",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -146.5,
+        19,
+        -23.593,
+        -95.5,
+        41,
+        -20.593
+      ],
+      "size": [
+        51,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        51
+      ],
+      "centroid": [
+        -121,
+        30,
+        -22.093
+      ],
+      "volume": 3366,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -16.26,
+        51.56,
+        -10.35
+      ],
+      "mesh": {
+        "posOffset": 199380,
+        "normOffset": 199524,
+        "idxOffset": 199596,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 14,
+      "code": "REF",
+      "name": "REF 28BYJ body",
+      "group": "B",
+      "category": "ref",
+      "bbox": [
+        -137.45,
+        21.5,
+        -13.093,
+        -109.45,
+        40,
+        14.907
+      ],
+      "size": [
+        28,
+        18.5,
+        28
+      ],
+      "sortedDims": [
+        18.5,
+        28,
+        28
+      ],
+      "centroid": [
+        -123.45,
+        30.75,
+        0.907
+      ],
+      "volume": 11344.63,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -17.36,
+        51.83,
+        0
+      ],
+      "mesh": {
+        "posOffset": 199668,
+        "normOffset": 201108,
+        "idxOffset": 201828,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 15,
+      "code": "REF",
+      "name": "REF 28BYJ face",
+      "group": "B",
+      "category": "ref",
+      "bbox": [
+        -127.45,
+        40,
+        -20.093,
+        -119.45,
+        41,
+        21.907
+      ],
+      "size": [
+        8,
+        1,
+        42
+      ],
+      "sortedDims": [
+        1,
+        8,
+        42
+      ],
+      "centroid": [
+        -123.45,
+        40.5,
+        0.907
+      ],
+      "volume": 327.81,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -17.36,
+        55.24,
+        0
+      ],
+      "mesh": {
+        "posOffset": 202764,
+        "normOffset": 203628,
+        "idxOffset": 204060,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 16,
+      "code": "REF",
+      "name": "REF 28BYJ spindle",
+      "group": "B",
+      "category": "ref",
+      "bbox": [
+        -118.9,
+        41,
+        -0.593,
+        -114,
+        51,
+        2.407
+      ],
+      "size": [
+        4.9,
+        10,
+        3
+      ],
+      "sortedDims": [
+        3,
+        4.9,
+        10
+      ],
+      "centroid": [
+        -116.45,
+        46,
+        0.907
+      ],
+      "volume": 136.9,
+      "vertCount": 132,
+      "triCount": 84,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -14.21,
+        57.16,
+        0
+      ],
+      "mesh": {
+        "posOffset": 204612,
+        "normOffset": 205404,
+        "idxOffset": 205800,
+        "idxCount": 252,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 17,
+      "code": "P01",
+      "name": "P01 yaw 18T",
+      "group": "B",
+      "category": "print",
+      "bbox": [
+        -128.818,
+        44,
+        -11.593,
+        -104.082,
+        50,
+        13.407
+      ],
+      "size": [
+        24.736,
+        6,
+        25
+      ],
+      "sortedDims": [
+        6,
+        24.736,
+        25
+      ],
+      "centroid": [
+        -116.45,
+        47,
+        0.907
+      ],
+      "volume": 2188.06,
+      "vertCount": 2076,
+      "triCount": 1384,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -14.21,
+        57.51,
+        0
+      ],
+      "mesh": {
+        "posOffset": 206304,
+        "normOffset": 218760,
+        "idxOffset": 224988,
+        "idxCount": 4152,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 18,
+      "code": "P02",
+      "name": "P02 kingpin",
+      "group": "B",
+      "category": "print",
+      "bbox": [
+        -69,
+        38,
+        -8.093,
+        -51,
+        56.45,
+        9.907
+      ],
+      "size": [
+        18,
+        18.45,
+        18
+      ],
+      "sortedDims": [
+        18,
+        18,
+        18.45
+      ],
+      "centroid": [
+        -60,
+        47.225,
+        0.907
+      ],
+      "volume": 1920.87,
+      "vertCount": 480,
+      "triCount": 316,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        57.59,
+        0
+      ],
+      "mesh": {
+        "posOffset": 233292,
+        "normOffset": 236172,
+        "idxOffset": 237612,
+        "idxCount": 948,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 19,
+      "code": "B06",
+      "name": "B06 yaw 72T",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -106.25,
+        44,
+        -45.343,
+        -13.75,
+        47,
+        47.157
+      ],
+      "size": [
+        92.5,
+        3,
+        92.5
+      ],
+      "sortedDims": [
+        3,
+        92.5,
+        92.5
+      ],
+      "centroid": [
+        -60,
+        45.5,
+        0.907
+      ],
+      "volume": 16364.81,
+      "vertCount": 8016,
+      "triCount": 5368,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        56.99,
+        0
+      ],
+      "mesh": {
+        "posOffset": 239508,
+        "normOffset": 287604,
+        "idxOffset": 311652,
+        "idxCount": 16104,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 20,
+      "code": "B06",
+      "name": "B06 yaw 72T",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -106.25,
+        47,
+        -45.343,
+        -13.75,
+        50,
+        47.157
+      ],
+      "size": [
+        92.5,
+        3,
+        92.5
+      ],
+      "sortedDims": [
+        3,
+        92.5,
+        92.5
+      ],
+      "centroid": [
+        -60,
+        48.5,
+        0.907
+      ],
+      "volume": 16364.81,
+      "vertCount": 8016,
+      "triCount": 5368,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        74.04,
+        0
+      ],
+      "mesh": {
+        "posOffset": 343860,
+        "normOffset": 391956,
+        "idxOffset": 416004,
+        "idxCount": 16104,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 21,
+      "code": "B07",
+      "name": "B07 rotor",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -103,
+        50,
+        -42.093,
+        -17,
+        53,
+        43.907
+      ],
+      "size": [
+        86,
+        3,
+        86
+      ],
+      "sortedDims": [
+        3,
+        86,
+        86
+      ],
+      "centroid": [
+        -60,
+        51.5,
+        0.907
+      ],
+      "volume": 17110.71,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        59.09,
+        0
+      ],
+      "mesh": {
+        "posOffset": 448212,
+        "normOffset": 451092,
+        "idxOffset": 452532,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 22,
+      "code": "B08",
+      "name": "B08 kingpin cap",
+      "group": "B",
+      "category": "laser",
+      "bbox": [
+        -69,
+        53.45,
+        -8.093,
+        -51,
+        56.45,
+        9.907
+      ],
+      "size": [
+        18,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        18,
+        18
+      ],
+      "centroid": [
+        -60,
+        54.95,
+        0.907
+      ],
+      "volume": 520.9,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        11.19,
+        60.3,
+        0
+      ],
+      "mesh": {
+        "posOffset": 454452,
+        "normOffset": 457332,
+        "idxOffset": 458772,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 23,
+      "code": "C01",
+      "name": "C01 servo side",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -160,
+        53,
+        -23.093,
+        -31,
+        192,
+        -20.093
+      ],
+      "size": [
+        129,
+        139,
+        3
+      ],
+      "sortedDims": [
+        3,
+        129,
+        139
+      ],
+      "centroid": [
+        -95.5,
+        122.5,
+        -21.593
+      ],
+      "volume": 22490.55,
+      "vertCount": 1968,
+      "triCount": 1340,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        -0.76,
+        121.76,
+        -3.04
+      ],
+      "mesh": {
+        "posOffset": 460692,
+        "normOffset": 472500,
+        "idxOffset": 478404,
+        "idxCount": 4020,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 24,
+      "code": "C02",
+      "name": "C02 back side",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -160,
+        53,
+        21.907,
+        -31,
+        192,
+        24.907
+      ],
+      "size": [
+        129,
+        139,
+        3
+      ],
+      "sortedDims": [
+        3,
+        129,
+        139
+      ],
+      "centroid": [
+        -95.5,
+        122.5,
+        23.407
+      ],
+      "volume": 23560.74,
+      "vertCount": 1008,
+      "triCount": 684,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        -0.76,
+        121.76,
+        17.21
+      ],
+      "mesh": {
+        "posOffset": 486444,
+        "normOffset": 492492,
+        "idxOffset": 495516,
+        "idxCount": 2052,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 25,
+      "code": "C03",
+      "name": "C03 bridge",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -89,
+        60,
+        -20.093,
+        -45,
+        63,
+        21.907
+      ],
+      "size": [
+        44,
+        3,
+        42
+      ],
+      "sortedDims": [
+        3,
+        42,
+        44
+      ],
+      "centroid": [
+        -67,
+        61.5,
+        0.907
+      ],
+      "volume": 5544,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        12.07,
+        100.41,
+        7.09
+      ],
+      "mesh": {
+        "posOffset": 499620,
+        "normOffset": 499764,
+        "idxOffset": 499836,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 26,
+      "code": "C03",
+      "name": "C03 bridge",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -101,
+        120,
+        -20.093,
+        -57,
+        123,
+        21.907
+      ],
+      "size": [
+        44,
+        3,
+        42
+      ],
+      "sortedDims": [
+        3,
+        42,
+        44
+      ],
+      "centroid": [
+        -79,
+        121.5,
+        0.907
+      ],
+      "volume": 5544,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        6.67,
+        121.41,
+        7.09
+      ],
+      "mesh": {
+        "posOffset": 499908,
+        "normOffset": 500052,
+        "idxOffset": 500124,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 27,
+      "code": "C04",
+      "name": "C04 foot tie",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -86,
+        63,
+        -20.093,
+        -83,
+        87,
+        21.907
+      ],
+      "size": [
+        3,
+        24,
+        42
+      ],
+      "sortedDims": [
+        3,
+        24,
+        42
+      ],
+      "centroid": [
+        -84.5,
+        75,
+        0.907
+      ],
+      "volume": 3024,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        4.19,
+        105.14,
+        7.09
+      ],
+      "mesh": {
+        "posOffset": 500196,
+        "normOffset": 500340,
+        "idxOffset": 500412,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 28,
+      "code": "C04",
+      "name": "C04 foot tie",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -48,
+        63,
+        -20.093,
+        -45,
+        87,
+        21.907
+      ],
+      "size": [
+        3,
+        24,
+        42
+      ],
+      "sortedDims": [
+        3,
+        24,
+        42
+      ],
+      "centroid": [
+        -46.5,
+        75,
+        0.907
+      ],
+      "volume": 3024,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        21.29,
+        105.14,
+        7.09
+      ],
+      "mesh": {
+        "posOffset": 500484,
+        "normOffset": 500628,
+        "idxOffset": 500700,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 29,
+      "code": "REF",
+      "name": "REF MG995",
+      "group": "C",
+      "category": "ref",
+      "bbox": [
+        -148.7,
+        141.4,
+        -23.093,
+        -108.1,
+        162,
+        15.907
+      ],
+      "size": [
+        40.6,
+        20.6,
+        39
+      ],
+      "sortedDims": [
+        20.6,
+        39,
+        40.6
+      ],
+      "centroid": [
+        -128.4,
+        151.7,
+        -3.593
+      ],
+      "volume": 32538.21,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -15.56,
+        131.98,
+        5.06
+      ],
+      "mesh": {
+        "posOffset": 500772,
+        "normOffset": 501636,
+        "idxOffset": 502068,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 30,
+      "code": "REF",
+      "name": "REF servo flange",
+      "group": "C",
+      "category": "ref",
+      "bbox": [
+        -155.4,
+        142.2,
+        -25.393,
+        -101.4,
+        161.2,
+        -23.093
+      ],
+      "size": [
+        54,
+        19,
+        2.3
+      ],
+      "sortedDims": [
+        2.3,
+        19,
+        54
+      ],
+      "centroid": [
+        -128.4,
+        151.7,
+        -24.243
+      ],
+      "volume": 2351.43,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -15.56,
+        131.98,
+        -4.23
+      ],
+      "mesh": {
+        "posOffset": 502620,
+        "normOffset": 503484,
+        "idxOffset": 503916,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 31,
+      "code": "REF",
+      "name": "REF stock horn",
+      "group": "C",
+      "category": "ref",
+      "bbox": [
+        -128.2,
+        141.9,
+        -31.093,
+        -108.6,
+        161.5,
+        -25.393
+      ],
+      "size": [
+        19.6,
+        19.6,
+        5.7
+      ],
+      "sortedDims": [
+        5.7,
+        19.6,
+        19.6
+      ],
+      "centroid": [
+        -118.4,
+        151.7,
+        -28.243
+      ],
+      "volume": 1712.73,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -11.06,
+        131.98,
+        -6.03
+      ],
+      "mesh": {
+        "posOffset": 504468,
+        "normOffset": 505908,
+        "idxOffset": 506628,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 32,
+      "code": "P03",
+      "name": "P03 horn 18T",
+      "group": "C",
+      "category": "print",
+      "bbox": [
+        -133.339,
+        136.705,
+        -40.093,
+        -103.461,
+        166.695,
+        -31.093
+      ],
+      "size": [
+        29.879,
+        29.991,
+        9
+      ],
+      "sortedDims": [
+        9,
+        29.879,
+        29.991
+      ],
+      "centroid": [
+        -118.4,
+        151.7,
+        -35.593
+      ],
+      "volume": 4634.45,
+      "vertCount": 2664,
+      "triCount": 1784,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -11.06,
+        131.98,
+        -9.34
+      ],
+      "mesh": {
+        "posOffset": 507564,
+        "normOffset": 523548,
+        "idxOffset": 531540,
+        "idxCount": 5352,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 33,
+      "code": "C05",
+      "name": "C05 lift 36T",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -114.481,
+        147.519,
+        -34.093,
+        -57.519,
+        204.481,
+        -31.093
+      ],
+      "size": [
+        56.961,
+        56.961,
+        3
+      ],
+      "sortedDims": [
+        3,
+        56.961,
+        56.961
+      ],
+      "centroid": [
+        -86,
+        176,
+        -32.593
+      ],
+      "volume": 5306.73,
+      "vertCount": 4992,
+      "triCount": 3352,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        3.52,
+        140.49,
+        -7.99
+      ],
+      "mesh": {
+        "posOffset": 542244,
+        "normOffset": 572196,
+        "idxOffset": 587172,
+        "idxCount": 10056,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 34,
+      "code": "C05",
+      "name": "C05 lift 36T",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -114.481,
+        147.519,
+        -37.093,
+        -57.519,
+        204.481,
+        -34.093
+      ],
+      "size": [
+        56.961,
+        56.961,
+        3
+      ],
+      "sortedDims": [
+        3,
+        56.961,
+        56.961
+      ],
+      "centroid": [
+        -86,
+        176,
+        -35.593
+      ],
+      "volume": 5306.72,
+      "vertCount": 4992,
+      "triCount": 3352,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        3.52,
+        156.49,
+        -9.34
+      ],
+      "mesh": {
+        "posOffset": 607284,
+        "normOffset": 637236,
+        "idxOffset": 652212,
+        "idxCount": 10056,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 35,
+      "code": "C05",
+      "name": "C05 lift 36T",
+      "group": "C",
+      "category": "laser",
+      "bbox": [
+        -114.481,
+        147.519,
+        -40.093,
+        -57.519,
+        204.481,
+        -37.093
+      ],
+      "size": [
+        56.961,
+        56.961,
+        3
+      ],
+      "sortedDims": [
+        3,
+        56.961,
+        56.961
+      ],
+      "centroid": [
+        -86,
+        176,
+        -38.593
+      ],
+      "volume": 5306.72,
+      "vertCount": 4992,
+      "triCount": 3352,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        3.52,
+        172.49,
+        -10.69
+      ],
+      "mesh": {
+        "posOffset": 672324,
+        "normOffset": 702276,
+        "idxOffset": 717252,
+        "idxCount": 10056,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 36,
+      "code": "D01",
+      "name": "D01 upper blade",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -97,
+        165,
+        -43.093,
+        95,
+        187,
+        -40.093
+      ],
+      "size": [
+        192,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        192
+      ],
+      "centroid": [
+        -1,
+        176,
+        -41.593
+      ],
+      "volume": 7680.58,
+      "vertCount": 1608,
+      "triCount": 1100,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        39.36,
+        179.13,
+        -19.2
+      ],
+      "mesh": {
+        "posOffset": 737364,
+        "normOffset": 747012,
+        "idxOffset": 751836,
+        "idxCount": 3300,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 37,
+      "code": "D01",
+      "name": "D01 upper blade",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -97,
+        165,
+        41.907,
+        95,
+        187,
+        44.907
+      ],
+      "size": [
+        192,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        192
+      ],
+      "centroid": [
+        -1,
+        176,
+        43.407
+      ],
+      "volume": 7680.58,
+      "vertCount": 1608,
+      "triCount": 1100,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        39.36,
+        179.13,
+        19.05
+      ],
+      "mesh": {
+        "posOffset": 758436,
+        "normOffset": 768084,
+        "idxOffset": 772908,
+        "idxCount": 3300,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 38,
+      "code": "D03",
+      "name": "D03 upper web",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -38,
+        183.5,
+        -40.093,
+        -20,
+        186.5,
+        41.907
+      ],
+      "size": [
+        18,
+        3,
+        82
+      ],
+      "sortedDims": [
+        3,
+        18,
+        82
+      ],
+      "centroid": [
+        -29,
+        185,
+        0.907
+      ],
+      "volume": 4428,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        26.76,
+        182.28,
+        -0.07
+      ],
+      "mesh": {
+        "posOffset": 779508,
+        "normOffset": 779652,
+        "idxOffset": 779724,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 39,
+      "code": "D03",
+      "name": "D03 upper web",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        38,
+        183.5,
+        -40.093,
+        56,
+        186.5,
+        41.907
+      ],
+      "size": [
+        18,
+        3,
+        82
+      ],
+      "sortedDims": [
+        3,
+        18,
+        82
+      ],
+      "centroid": [
+        47,
+        185,
+        0.907
+      ],
+      "volume": 4428,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        60.96,
+        182.28,
+        -0.07
+      ],
+      "mesh": {
+        "posOffset": 779796,
+        "normOffset": 779940,
+        "idxOffset": 780012,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 40,
+      "code": "D02",
+      "name": "D02 lower blade",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -97,
+        137,
+        -27.093,
+        95,
+        159,
+        -24.093
+      ],
+      "size": [
+        192,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        192
+      ],
+      "centroid": [
+        -1,
+        148,
+        -25.593
+      ],
+      "volume": 6771.98,
+      "vertCount": 1740,
+      "triCount": 1188,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        39.36,
+        169.32,
+        -12
+      ],
+      "mesh": {
+        "posOffset": 780084,
+        "normOffset": 790524,
+        "idxOffset": 795744,
+        "idxCount": 3564,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 41,
+      "code": "D02",
+      "name": "D02 lower blade",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -97,
+        137,
+        25.907,
+        95,
+        159,
+        28.907
+      ],
+      "size": [
+        192,
+        22,
+        3
+      ],
+      "sortedDims": [
+        3,
+        22,
+        192
+      ],
+      "centroid": [
+        -1,
+        148,
+        27.407
+      ],
+      "volume": 6771.98,
+      "vertCount": 1740,
+      "triCount": 1188,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        39.36,
+        169.32,
+        11.85
+      ],
+      "mesh": {
+        "posOffset": 802872,
+        "normOffset": 813312,
+        "idxOffset": 818532,
+        "idxCount": 3564,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 42,
+      "code": "D04",
+      "name": "D04 lower web",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -38,
+        140.5,
+        -24.093,
+        -20,
+        143.5,
+        25.907
+      ],
+      "size": [
+        18,
+        3,
+        50
+      ],
+      "sortedDims": [
+        3,
+        18,
+        50
+      ],
+      "centroid": [
+        -29,
+        142,
+        0.907
+      ],
+      "volume": 2700,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        26.76,
+        167.22,
+        -0.07
+      ],
+      "mesh": {
+        "posOffset": 825660,
+        "normOffset": 825804,
+        "idxOffset": 825876,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 43,
+      "code": "D04",
+      "name": "D04 lower web",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        38,
+        140.5,
+        -24.093,
+        56,
+        143.5,
+        25.907
+      ],
+      "size": [
+        18,
+        3,
+        50
+      ],
+      "sortedDims": [
+        3,
+        18,
+        50
+      ],
+      "centroid": [
+        47,
+        142,
+        0.907
+      ],
+      "volume": 2700,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        60.96,
+        167.22,
+        -0.07
+      ],
+      "mesh": {
+        "posOffset": 825948,
+        "normOffset": 826092,
+        "idxOffset": 826164,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 44,
+      "code": "E01",
+      "name": "E01 cheek",
+      "group": "E",
+      "category": "laser",
+      "bbox": [
+        73,
+        128,
+        -23.093,
+        140,
+        187,
+        -20.093
+      ],
+      "size": [
+        67,
+        59,
+        3
+      ],
+      "sortedDims": [
+        3,
+        59,
+        67
+      ],
+      "centroid": [
+        106.5,
+        157.5,
+        -21.593
+      ],
+      "volume": 7333.69,
+      "vertCount": 804,
+      "triCount": 544,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        92.95,
+        201.14,
+        -10.13
+      ],
+      "mesh": {
+        "posOffset": 826236,
+        "normOffset": 831060,
+        "idxOffset": 833472,
+        "idxCount": 1632,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 45,
+      "code": "E01",
+      "name": "E01 cheek",
+      "group": "E",
+      "category": "laser",
+      "bbox": [
+        73,
+        128,
+        21.907,
+        140,
+        187,
+        24.907
+      ],
+      "size": [
+        67,
+        59,
+        3
+      ],
+      "sortedDims": [
+        3,
+        59,
+        67
+      ],
+      "centroid": [
+        106.5,
+        157.5,
+        23.407
+      ],
+      "volume": 7333.69,
+      "vertCount": 804,
+      "triCount": 544,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        92.95,
+        201.14,
+        10.13
+      ],
+      "mesh": {
+        "posOffset": 836736,
+        "normOffset": 841560,
+        "idxOffset": 843972,
+        "idxCount": 1632,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 46,
+      "code": "E02",
+      "name": "E02 wrist shelf",
+      "group": "E",
+      "category": "laser",
+      "bbox": [
+        88,
+        128,
+        -20.093,
+        140,
+        131,
+        21.907
+      ],
+      "size": [
+        52,
+        3,
+        42
+      ],
+      "sortedDims": [
+        3,
+        42,
+        52
+      ],
+      "centroid": [
+        114,
+        129.5,
+        0.907
+      ],
+      "volume": 6033.25,
+      "vertCount": 672,
+      "triCount": 456,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        96.32,
+        191.34,
+        0
+      ],
+      "mesh": {
+        "posOffset": 847236,
+        "normOffset": 851268,
+        "idxOffset": 853284,
+        "idxCount": 1368,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 47,
+      "code": "E03",
+      "name": "E03 wrist tie",
+      "group": "E",
+      "category": "laser",
+      "bbox": [
+        90,
+        148,
+        -20.093,
+        93,
+        160,
+        21.907
+      ],
+      "size": [
+        3,
+        12,
+        42
+      ],
+      "sortedDims": [
+        3,
+        12,
+        42
+      ],
+      "centroid": [
+        91.5,
+        154,
+        0.907
+      ],
+      "volume": 1512,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        86.2,
+        199.91,
+        0
+      ],
+      "mesh": {
+        "posOffset": 856020,
+        "normOffset": 856164,
+        "idxOffset": 856236,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 48,
+      "code": "REF",
+      "name": "REF 28BYJ body",
+      "group": "E",
+      "category": "ref",
+      "bbox": [
+        107,
+        132,
+        -13.093,
+        135,
+        150.5,
+        14.907
+      ],
+      "size": [
+        28,
+        18.5,
+        28
+      ],
+      "sortedDims": [
+        18.5,
+        28,
+        28
+      ],
+      "centroid": [
+        121,
+        141.25,
+        0.907
+      ],
+      "volume": 11344.62,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        99.47,
+        195.45,
+        0
+      ],
+      "mesh": {
+        "posOffset": 856308,
+        "normOffset": 857748,
+        "idxOffset": 858468,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 49,
+      "code": "REF",
+      "name": "REF 28BYJ face",
+      "group": "E",
+      "category": "ref",
+      "bbox": [
+        117,
+        131,
+        -20.093,
+        125,
+        132,
+        21.907
+      ],
+      "size": [
+        8,
+        1,
+        42
+      ],
+      "sortedDims": [
+        1,
+        8,
+        42
+      ],
+      "centroid": [
+        121,
+        131.5,
+        0.907
+      ],
+      "volume": 327.81,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        99.47,
+        192.04,
+        0
+      ],
+      "mesh": {
+        "posOffset": 859404,
+        "normOffset": 860268,
+        "idxOffset": 860700,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 50,
+      "code": "REF",
+      "name": "REF 28BYJ spindle",
+      "group": "E",
+      "category": "ref",
+      "bbox": [
+        111.55,
+        121,
+        -0.593,
+        116.45,
+        131,
+        2.407
+      ],
+      "size": [
+        4.9,
+        10,
+        3
+      ],
+      "sortedDims": [
+        3,
+        4.9,
+        10
+      ],
+      "centroid": [
+        114,
+        126,
+        0.907
+      ],
+      "volume": 136.9,
+      "vertCount": 132,
+      "triCount": 84,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        96.32,
+        190.11,
+        0
+      ],
+      "mesh": {
+        "posOffset": 861252,
+        "normOffset": 862044,
+        "idxOffset": 862440,
+        "idxCount": 252,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 51,
+      "code": "P04",
+      "name": "P04 long rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        -91.4,
+        170.6,
+        18.307,
+        -80.6,
+        181.4,
+        47.307
+      ],
+      "size": [
+        10.8,
+        10.8,
+        29
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        29
+      ],
+      "centroid": [
+        -86,
+        176,
+        32.807
+      ],
+      "volume": 704.09,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        1.11,
+        179.13,
+        14.28
+      ],
+      "mesh": {
+        "posOffset": 862944,
+        "normOffset": 867264,
+        "idxOffset": 869424,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 52,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -91.5,
+        170.5,
+        18.507,
+        -80.5,
+        181.5,
+        21.507
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        -86,
+        176,
+        20.007
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        1.11,
+        179.13,
+        8.52
+      ],
+      "mesh": {
+        "posOffset": 872304,
+        "normOffset": 875184,
+        "idxOffset": 876624,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 53,
+      "code": "P06",
+      "name": "P06 wide sleeve",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        -91.2,
+        170.8,
+        25.107,
+        -80.8,
+        181.2,
+        41.657
+      ],
+      "size": [
+        10.4,
+        10.4,
+        16.55
+      ],
+      "sortedDims": [
+        10.4,
+        10.4,
+        16.55
+      ],
+      "centroid": [
+        -86,
+        176,
+        33.382
+      ],
+      "volume": 876.51,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        1.11,
+        179.13,
+        14.54
+      ],
+      "mesh": {
+        "posOffset": 878544,
+        "normOffset": 881424,
+        "idxOffset": 882864,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 54,
+      "code": "P04",
+      "name": "P04 long rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        -91.4,
+        170.6,
+        -45.493,
+        -80.6,
+        181.4,
+        -16.493
+      ],
+      "size": [
+        10.8,
+        10.8,
+        29
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        29
+      ],
+      "centroid": [
+        -86,
+        176,
+        -30.993
+      ],
+      "volume": 704.09,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        1.11,
+        179.13,
+        -14.43
+      ],
+      "mesh": {
+        "posOffset": 884784,
+        "normOffset": 889104,
+        "idxOffset": 891264,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 55,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -91.5,
+        170.5,
+        -19.693,
+        -80.5,
+        181.5,
+        -16.693
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        -86,
+        176,
+        -18.193
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        1.11,
+        195.13,
+        -8.67
+      ],
+      "mesh": {
+        "posOffset": 894144,
+        "normOffset": 897024,
+        "idxOffset": 898464,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 56,
+      "code": "P07",
+      "name": "P07 narrow sleeve",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        -91.2,
+        170.8,
+        -30.843,
+        -80.8,
+        181.2,
+        -23.293
+      ],
+      "size": [
+        10.4,
+        10.4,
+        7.55
+      ],
+      "sortedDims": [
+        7.55,
+        10.4,
+        10.4
+      ],
+      "centroid": [
+        -86,
+        176,
+        -27.068
+      ],
+      "volume": 399.86,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        1.11,
+        179.13,
+        -12.66
+      ],
+      "mesh": {
+        "posOffset": 900384,
+        "normOffset": 903264,
+        "idxOffset": 904704,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 57,
+      "code": "P05",
+      "name": "P05 short rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        -91.4,
+        142.6,
+        18.307,
+        -80.6,
+        153.4,
+        31.307
+      ],
+      "size": [
+        10.8,
+        10.8,
+        13
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        13
+      ],
+      "centroid": [
+        -86,
+        148,
+        24.807
+      ],
+      "volume": 400.13,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        1.11,
+        169.32,
+        10.68
+      ],
+      "mesh": {
+        "posOffset": 906624,
+        "normOffset": 910944,
+        "idxOffset": 913104,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 58,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -91.5,
+        142.5,
+        18.507,
+        -80.5,
+        153.5,
+        21.507
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        -86,
+        148,
+        20.007
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        1.11,
+        201.32,
+        8.52
+      ],
+      "mesh": {
+        "posOffset": 915984,
+        "normOffset": 918864,
+        "idxOffset": 920304,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 59,
+      "code": "P05",
+      "name": "P05 short rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        -91.4,
+        142.6,
+        -29.493,
+        -80.6,
+        153.4,
+        -16.493
+      ],
+      "size": [
+        10.8,
+        10.8,
+        13
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        13
+      ],
+      "centroid": [
+        -86,
+        148,
+        -22.993
+      ],
+      "volume": 400.13,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        1.11,
+        169.32,
+        -10.83
+      ],
+      "mesh": {
+        "posOffset": 922224,
+        "normOffset": 926544,
+        "idxOffset": 928704,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 60,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        -91.5,
+        142.5,
+        -19.693,
+        -80.5,
+        153.5,
+        -16.693
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        -86,
+        148,
+        -18.193
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        1.11,
+        217.32,
+        -8.67
+      ],
+      "mesh": {
+        "posOffset": 931584,
+        "normOffset": 934464,
+        "idxOffset": 935904,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 61,
+      "code": "P04",
+      "name": "P04 long rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        78.6,
+        170.6,
+        18.307,
+        89.4,
+        181.4,
+        47.307
+      ],
+      "size": [
+        10.8,
+        10.8,
+        29
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        29
+      ],
+      "centroid": [
+        84,
+        176,
+        32.807
+      ],
+      "volume": 704.09,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        77.61,
+        179.13,
+        14.28
+      ],
+      "mesh": {
+        "posOffset": 937824,
+        "normOffset": 942144,
+        "idxOffset": 944304,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 62,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        78.5,
+        170.5,
+        18.507,
+        89.5,
+        181.5,
+        21.507
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        84,
+        176,
+        20.007
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        77.61,
+        243.13,
+        8.52
+      ],
+      "mesh": {
+        "posOffset": 947184,
+        "normOffset": 950064,
+        "idxOffset": 951504,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 63,
+      "code": "P06",
+      "name": "P06 wide sleeve",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        78.8,
+        170.8,
+        25.107,
+        89.2,
+        181.2,
+        41.657
+      ],
+      "size": [
+        10.4,
+        10.4,
+        16.55
+      ],
+      "sortedDims": [
+        10.4,
+        10.4,
+        16.55
+      ],
+      "centroid": [
+        84,
+        176,
+        33.382
+      ],
+      "volume": 876.51,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        77.61,
+        179.13,
+        14.54
+      ],
+      "mesh": {
+        "posOffset": 953424,
+        "normOffset": 956304,
+        "idxOffset": 957744,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 64,
+      "code": "P04",
+      "name": "P04 long rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        78.6,
+        170.6,
+        -45.493,
+        89.4,
+        181.4,
+        -16.493
+      ],
+      "size": [
+        10.8,
+        10.8,
+        29
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        29
+      ],
+      "centroid": [
+        84,
+        176,
+        -30.993
+      ],
+      "volume": 704.09,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        77.61,
+        179.13,
+        -14.43
+      ],
+      "mesh": {
+        "posOffset": 959664,
+        "normOffset": 963984,
+        "idxOffset": 966144,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 65,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        78.5,
+        170.5,
+        -19.693,
+        89.5,
+        181.5,
+        -16.693
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        84,
+        176,
+        -18.193
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        77.61,
+        259.13,
+        -8.67
+      ],
+      "mesh": {
+        "posOffset": 969024,
+        "normOffset": 971904,
+        "idxOffset": 973344,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 66,
+      "code": "P06",
+      "name": "P06 wide sleeve",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        78.8,
+        170.8,
+        -39.843,
+        89.2,
+        181.2,
+        -23.293
+      ],
+      "size": [
+        10.4,
+        10.4,
+        16.55
+      ],
+      "sortedDims": [
+        10.4,
+        10.4,
+        16.55
+      ],
+      "centroid": [
+        84,
+        176,
+        -31.568
+      ],
+      "volume": 876.51,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        77.61,
+        179.13,
+        -14.69
+      ],
+      "mesh": {
+        "posOffset": 975264,
+        "normOffset": 978144,
+        "idxOffset": 979584,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 67,
+      "code": "P05",
+      "name": "P05 short rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        78.6,
+        142.6,
+        18.307,
+        89.4,
+        153.4,
+        31.307
+      ],
+      "size": [
+        10.8,
+        10.8,
+        13
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        13
+      ],
+      "centroid": [
+        84,
+        148,
+        24.807
+      ],
+      "volume": 400.13,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        77.61,
+        169.32,
+        10.68
+      ],
+      "mesh": {
+        "posOffset": 981504,
+        "normOffset": 985824,
+        "idxOffset": 987984,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 68,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        78.5,
+        142.5,
+        18.507,
+        89.5,
+        153.5,
+        21.507
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        84,
+        148,
+        20.007
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        77.61,
+        265.32,
+        8.52
+      ],
+      "mesh": {
+        "posOffset": 990864,
+        "normOffset": 993744,
+        "idxOffset": 995184,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 69,
+      "code": "P05",
+      "name": "P05 short rivet",
+      "group": "D",
+      "category": "print",
+      "bbox": [
+        78.6,
+        142.6,
+        -29.493,
+        89.4,
+        153.4,
+        -16.493
+      ],
+      "size": [
+        10.8,
+        10.8,
+        13
+      ],
+      "sortedDims": [
+        10.8,
+        10.8,
+        13
+      ],
+      "centroid": [
+        84,
+        148,
+        -22.993
+      ],
+      "volume": 400.13,
+      "vertCount": 720,
+      "triCount": 480,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        77.61,
+        169.32,
+        -10.83
+      ],
+      "mesh": {
+        "posOffset": 997104,
+        "normOffset": 1001424,
+        "idxOffset": 1003584,
+        "idxCount": 1440,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 70,
+      "code": "D05",
+      "name": "D05 lock collar",
+      "group": "D",
+      "category": "laser",
+      "bbox": [
+        78.5,
+        142.5,
+        -19.693,
+        89.5,
+        153.5,
+        -16.693
+      ],
+      "size": [
+        11,
+        11,
+        3
+      ],
+      "sortedDims": [
+        3,
+        11,
+        11
+      ],
+      "centroid": [
+        84,
+        148,
+        -18.193
+      ],
+      "volume": 196.04,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        20,
+        -95
+      ],
+      "explodeVec": [
+        77.61,
+        281.32,
+        -8.67
+      ],
+      "mesh": {
+        "posOffset": 1006464,
+        "normOffset": 1009344,
+        "idxOffset": 1010784,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 71,
+      "code": "P08",
+      "name": "P08 T key",
+      "group": "E",
+      "category": "print",
+      "bbox": [
+        106,
+        117.5,
+        -5.093,
+        122,
+        127.5,
+        6.907
+      ],
+      "size": [
+        16,
+        10,
+        12
+      ],
+      "sortedDims": [
+        10,
+        12,
+        16
+      ],
+      "centroid": [
+        114,
+        122.5,
+        0.907
+      ],
+      "volume": 1231.86,
+      "vertCount": 184,
+      "triCount": 116,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        96.32,
+        188.89,
+        0
+      ],
+      "mesh": {
+        "posOffset": 1012704,
+        "normOffset": 1013808,
+        "idxOffset": 1014360,
+        "idxCount": 348,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 72,
+      "code": "F01",
+      "name": "F01 rail wall",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        88,
+        125,
+        -8.093,
+        91,
+        128,
+        9.907
+      ],
+      "size": [
+        3,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        3,
+        18
+      ],
+      "centroid": [
+        89.5,
+        126.5,
+        0.907
+      ],
+      "volume": 162,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        159.78,
+        191.81,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1015056,
+        "normOffset": 1015200,
+        "idxOffset": 1015272,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 73,
+      "code": "F01",
+      "name": "F01 rail wall",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        88,
+        122,
+        -8.093,
+        91,
+        125,
+        9.907
+      ],
+      "size": [
+        3,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        3,
+        18
+      ],
+      "centroid": [
+        89.5,
+        123.5,
+        0.907
+      ],
+      "volume": 162,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        159.78,
+        190.76,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1015344,
+        "normOffset": 1015488,
+        "idxOffset": 1015560,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 74,
+      "code": "F02",
+      "name": "F02 rail lip",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        88,
+        119,
+        -8.093,
+        94,
+        122,
+        9.907
+      ],
+      "size": [
+        6,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        6,
+        18
+      ],
+      "centroid": [
+        91,
+        120.5,
+        0.907
+      ],
+      "volume": 324,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        160.45,
+        189.71,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1015632,
+        "normOffset": 1015776,
+        "idxOffset": 1015848,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 75,
+      "code": "F01",
+      "name": "F01 rail wall",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        137,
+        125,
+        -8.093,
+        140,
+        128,
+        9.907
+      ],
+      "size": [
+        3,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        3,
+        18
+      ],
+      "centroid": [
+        138.5,
+        126.5,
+        0.907
+      ],
+      "volume": 162,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        181.82,
+        191.81,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1015920,
+        "normOffset": 1016064,
+        "idxOffset": 1016136,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 76,
+      "code": "F01",
+      "name": "F01 rail wall",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        137,
+        122,
+        -8.093,
+        140,
+        125,
+        9.907
+      ],
+      "size": [
+        3,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        3,
+        18
+      ],
+      "centroid": [
+        138.5,
+        123.5,
+        0.907
+      ],
+      "volume": 162,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        181.82,
+        190.76,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1016208,
+        "normOffset": 1016352,
+        "idxOffset": 1016424,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 77,
+      "code": "F02",
+      "name": "F02 rail lip",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        134,
+        119,
+        -8.093,
+        140,
+        122,
+        9.907
+      ],
+      "size": [
+        6,
+        3,
+        18
+      ],
+      "sortedDims": [
+        3,
+        6,
+        18
+      ],
+      "centroid": [
+        137,
+        120.5,
+        0.907
+      ],
+      "volume": 324,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        181.15,
+        189.71,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1016496,
+        "normOffset": 1016640,
+        "idxOffset": 1016712,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 78,
+      "code": "P09",
+      "name": "P09 T receiver",
+      "group": "F",
+      "category": "print",
+      "bbox": [
+        103,
+        113,
+        -6.093,
+        125,
+        125,
+        10.507
+      ],
+      "size": [
+        22,
+        12,
+        16.6
+      ],
+      "sortedDims": [
+        12,
+        16.6,
+        22
+      ],
+      "centroid": [
+        114,
+        119,
+        2.207
+      ],
+      "volume": 2871.52,
+      "vertCount": 72,
+      "triCount": 44,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        170.8,
+        189.19,
+        6.15
+      ],
+      "mesh": {
+        "posOffset": 1016784,
+        "normOffset": 1017216,
+        "idxOffset": 1017432,
+        "idxCount": 132,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 79,
+      "code": "F03",
+      "name": "F03 gripper deck",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        79,
+        108,
+        -12.093,
+        149,
+        111,
+        13.907
+      ],
+      "size": [
+        70,
+        3,
+        26
+      ],
+      "sortedDims": [
+        3,
+        26,
+        70
+      ],
+      "centroid": [
+        114,
+        109.5,
+        0.907
+      ],
+      "volume": 5354.11,
+      "vertCount": 384,
+      "triCount": 256,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        170.8,
+        185.86,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1017696,
+        "normOffset": 1020000,
+        "idxOffset": 1021152,
+        "idxCount": 768,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 80,
+      "code": "F04",
+      "name": "F04 guide riser",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        94.5,
+        111,
+        -6.593,
+        97.5,
+        122,
+        8.407
+      ],
+      "size": [
+        3,
+        11,
+        15
+      ],
+      "sortedDims": [
+        3,
+        11,
+        15
+      ],
+      "centroid": [
+        96,
+        116.5,
+        0.907
+      ],
+      "volume": 495,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        162.7,
+        188.31,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1022688,
+        "normOffset": 1022832,
+        "idxOffset": 1022904,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 81,
+      "code": "F05",
+      "name": "F05 guide flange",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        91.5,
+        122,
+        -6.593,
+        97.5,
+        125,
+        8.407
+      ],
+      "size": [
+        6,
+        3,
+        15
+      ],
+      "sortedDims": [
+        3,
+        6,
+        15
+      ],
+      "centroid": [
+        94.5,
+        123.5,
+        0.907
+      ],
+      "volume": 270,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        162.03,
+        190.76,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1022976,
+        "normOffset": 1023120,
+        "idxOffset": 1023192,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 82,
+      "code": "F04",
+      "name": "F04 guide riser",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        130.5,
+        111,
+        -6.593,
+        133.5,
+        122,
+        8.407
+      ],
+      "size": [
+        3,
+        11,
+        15
+      ],
+      "sortedDims": [
+        3,
+        11,
+        15
+      ],
+      "centroid": [
+        132,
+        116.5,
+        0.907
+      ],
+      "volume": 495,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        178.9,
+        188.31,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1023264,
+        "normOffset": 1023408,
+        "idxOffset": 1023480,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 83,
+      "code": "F05",
+      "name": "F05 guide flange",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        130.5,
+        122,
+        -6.593,
+        136.5,
+        125,
+        8.407
+      ],
+      "size": [
+        6,
+        3,
+        15
+      ],
+      "sortedDims": [
+        3,
+        6,
+        15
+      ],
+      "centroid": [
+        133.5,
+        123.5,
+        0.907
+      ],
+      "volume": 270,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        179.57,
+        190.76,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1023552,
+        "normOffset": 1023696,
+        "idxOffset": 1023768,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 84,
+      "code": "P10",
+      "name": "P10 jaw cam",
+      "group": "F",
+      "category": "print",
+      "bbox": [
+        109,
+        102,
+        -9.093,
+        119,
+        113,
+        10.907
+      ],
+      "size": [
+        10,
+        11,
+        20
+      ],
+      "sortedDims": [
+        10,
+        11,
+        20
+      ],
+      "centroid": [
+        114,
+        107.5,
+        0.907
+      ],
+      "volume": 951.12,
+      "vertCount": 480,
+      "triCount": 316,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        170.8,
+        185.16,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1023840,
+        "normOffset": 1026720,
+        "idxOffset": 1028160,
+        "idxCount": 948,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 85,
+      "code": "F07",
+      "name": "F07 jaw L",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        97.896,
+        59.116,
+        -0.593,
+        112.45,
+        107.5,
+        2.407
+      ],
+      "size": [
+        14.554,
+        48.384,
+        3
+      ],
+      "sortedDims": [
+        3,
+        14.554,
+        48.384
+      ],
+      "centroid": [
+        105.173,
+        83.308,
+        0.907
+      ],
+      "volume": 952.03,
+      "vertCount": 294,
+      "triCount": 192,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        166.83,
+        176.69,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1030056,
+        "normOffset": 1031820,
+        "idxOffset": 1032702,
+        "idxCount": 576,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 86,
+      "code": "F08",
+      "name": "F08 spring wall",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        86,
+        93,
+        -5.093,
+        89,
+        108,
+        6.907
+      ],
+      "size": [
+        3,
+        15,
+        12
+      ],
+      "sortedDims": [
+        3,
+        12,
+        15
+      ],
+      "centroid": [
+        87.5,
+        100.5,
+        0.907
+      ],
+      "volume": 540,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        -95,
+        20,
+        0
+      ],
+      "explodeVec": [
+        158.88,
+        182.71,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1033854,
+        "normOffset": 1033998,
+        "idxOffset": 1034070,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 87,
+      "code": "F10",
+      "name": "F10 window L",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        89,
+        95.6,
+        2.657,
+        103.5,
+        108,
+        5.657
+      ],
+      "size": [
+        14.5,
+        12.4,
+        3
+      ],
+      "sortedDims": [
+        3,
+        12.4,
+        14.5
+      ],
+      "centroid": [
+        96.25,
+        101.8,
+        4.157
+      ],
+      "volume": 343.68,
+      "vertCount": 48,
+      "triCount": 28,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        162.81,
+        183.17,
+        7.03
+      ],
+      "mesh": {
+        "posOffset": 1034142,
+        "normOffset": 1034430,
+        "idxOffset": 1034574,
+        "idxCount": 84,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 88,
+      "code": "F10",
+      "name": "F10 window L",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        89,
+        95.6,
+        -3.843,
+        103.5,
+        108,
+        -0.843
+      ],
+      "size": [
+        14.5,
+        12.4,
+        3
+      ],
+      "sortedDims": [
+        3,
+        12.4,
+        14.5
+      ],
+      "centroid": [
+        96.25,
+        101.8,
+        -2.343
+      ],
+      "volume": 343.68,
+      "vertCount": 48,
+      "triCount": 28,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        162.81,
+        183.17,
+        4.11
+      ],
+      "mesh": {
+        "posOffset": 1034742,
+        "normOffset": 1035030,
+        "idxOffset": 1035174,
+        "idxCount": 84,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 89,
+      "code": "F11",
+      "name": "F11 jaw keeper",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        89,
+        92.6,
+        -3.843,
+        97,
+        95.6,
+        5.657
+      ],
+      "size": [
+        8,
+        3,
+        9.5
+      ],
+      "sortedDims": [
+        3,
+        8,
+        9.5
+      ],
+      "centroid": [
+        93,
+        94.1,
+        0.907
+      ],
+      "volume": 228,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        161.35,
+        180.47,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1035342,
+        "normOffset": 1035486,
+        "idxOffset": 1035558,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 90,
+      "code": "REF",
+      "name": "REF spring envelope",
+      "group": "F",
+      "category": "ref",
+      "bbox": [
+        89,
+        97.52,
+        -1.573,
+        98,
+        102.48,
+        3.387
+      ],
+      "size": [
+        9,
+        4.96,
+        4.96
+      ],
+      "sortedDims": [
+        4.96,
+        4.96,
+        9
+      ],
+      "centroid": [
+        93.5,
+        100,
+        0.907
+      ],
+      "volume": 173.18,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        161.57,
+        182.54,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1035630,
+        "normOffset": 1037070,
+        "idxOffset": 1037790,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 91,
+      "code": "F06",
+      "name": "F06 jaw R",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        115.55,
+        59.116,
+        -0.593,
+        130.104,
+        107.5,
+        2.407
+      ],
+      "size": [
+        14.554,
+        48.384,
+        3
+      ],
+      "sortedDims": [
+        3,
+        14.554,
+        48.384
+      ],
+      "centroid": [
+        122.827,
+        83.308,
+        0.907
+      ],
+      "volume": 952.03,
+      "vertCount": 294,
+      "triCount": 192,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        174.77,
+        176.69,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1038726,
+        "normOffset": 1040490,
+        "idxOffset": 1041372,
+        "idxCount": 576,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 92,
+      "code": "F08",
+      "name": "F08 spring wall",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        139,
+        93,
+        -5.093,
+        142,
+        108,
+        6.907
+      ],
+      "size": [
+        3,
+        15,
+        12
+      ],
+      "sortedDims": [
+        3,
+        12,
+        15
+      ],
+      "centroid": [
+        140.5,
+        100.5,
+        0.907
+      ],
+      "volume": 540,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        95,
+        20,
+        0
+      ],
+      "explodeVec": [
+        182.72,
+        182.71,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1042524,
+        "normOffset": 1042668,
+        "idxOffset": 1042740,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 93,
+      "code": "F09",
+      "name": "F09 window R",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        124.5,
+        95.6,
+        2.657,
+        139,
+        108,
+        5.657
+      ],
+      "size": [
+        14.5,
+        12.4,
+        3
+      ],
+      "sortedDims": [
+        3,
+        12.4,
+        14.5
+      ],
+      "centroid": [
+        131.75,
+        101.8,
+        4.157
+      ],
+      "volume": 343.68,
+      "vertCount": 48,
+      "triCount": 28,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        178.79,
+        183.17,
+        7.03
+      ],
+      "mesh": {
+        "posOffset": 1042812,
+        "normOffset": 1043100,
+        "idxOffset": 1043244,
+        "idxCount": 84,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 94,
+      "code": "F09",
+      "name": "F09 window R",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        124.5,
+        95.6,
+        -3.843,
+        139,
+        108,
+        -0.843
+      ],
+      "size": [
+        14.5,
+        12.4,
+        3
+      ],
+      "sortedDims": [
+        3,
+        12.4,
+        14.5
+      ],
+      "centroid": [
+        131.75,
+        101.8,
+        -2.343
+      ],
+      "volume": 343.68,
+      "vertCount": 48,
+      "triCount": 28,
+      "insertVec": [
+        0,
+        20,
+        95
+      ],
+      "explodeVec": [
+        178.79,
+        183.17,
+        4.11
+      ],
+      "mesh": {
+        "posOffset": 1043412,
+        "normOffset": 1043700,
+        "idxOffset": 1043844,
+        "idxCount": 84,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 95,
+      "code": "F11",
+      "name": "F11 jaw keeper",
+      "group": "F",
+      "category": "laser",
+      "bbox": [
+        131,
+        92.6,
+        -3.843,
+        139,
+        95.6,
+        5.657
+      ],
+      "size": [
+        8,
+        3,
+        9.5
+      ],
+      "sortedDims": [
+        3,
+        8,
+        9.5
+      ],
+      "centroid": [
+        135,
+        94.1,
+        0.907
+      ],
+      "volume": 228,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        180.25,
+        180.47,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1044012,
+        "normOffset": 1044156,
+        "idxOffset": 1044228,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 96,
+      "code": "REF",
+      "name": "REF spring envelope",
+      "group": "F",
+      "category": "ref",
+      "bbox": [
+        130,
+        97.52,
+        -1.573,
+        139,
+        102.48,
+        3.387
+      ],
+      "size": [
+        9,
+        4.96,
+        4.96
+      ],
+      "sortedDims": [
+        4.96,
+        4.96,
+        9
+      ],
+      "centroid": [
+        134.5,
+        100,
+        0.907
+      ],
+      "volume": 173.18,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        180.03,
+        182.54,
+        5.57
+      ],
+      "mesh": {
+        "posOffset": 1044300,
+        "normOffset": 1045740,
+        "idxOffset": 1046460,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 97,
+      "code": "G01",
+      "name": "G01 tall dock wall",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        27.374,
+        19,
+        88.28,
+        45.052,
+        71,
+        105.958
+      ],
+      "size": [
+        17.678,
+        52,
+        17.678
+      ],
+      "sortedDims": [
+        17.678,
+        17.678,
+        52
+      ],
+      "centroid": [
+        36.213,
+        45,
+        97.119
+      ],
+      "volume": 3432,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -50.99,
+        70.39,
+        169.36
+      ],
+      "mesh": {
+        "posOffset": 1047396,
+        "normOffset": 1047540,
+        "idxOffset": 1047612,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 98,
+      "code": "G03",
+      "name": "G03 dock ledge",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        22.071,
+        71,
+        82.977,
+        50.355,
+        74,
+        111.261
+      ],
+      "size": [
+        28.284,
+        3,
+        28.284
+      ],
+      "sortedDims": [
+        3,
+        28.284,
+        28.284
+      ],
+      "centroid": [
+        36.213,
+        72.5,
+        97.119
+      ],
+      "volume": 612,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -50.99,
+        80.02,
+        169.36
+      ],
+      "mesh": {
+        "posOffset": 1047684,
+        "normOffset": 1047828,
+        "idxOffset": 1047900,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 99,
+      "code": "G04",
+      "name": "G04 dock foot",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        17.828,
+        19,
+        78.735,
+        43.991,
+        22,
+        104.897
+      ],
+      "size": [
+        26.163,
+        3,
+        26.163
+      ],
+      "sortedDims": [
+        3,
+        26.163,
+        26.163
+      ],
+      "centroid": [
+        30.909,
+        20.5,
+        91.816
+      ],
+      "volume": 900,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -53.37,
+        61.82,
+        166.97
+      ],
+      "mesh": {
+        "posOffset": 1047972,
+        "normOffset": 1048116,
+        "idxOffset": 1048188,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 100,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        22.212,
+        74,
+        104.756,
+        28.576,
+        77,
+        111.12
+      ],
+      "size": [
+        6.364,
+        3,
+        6.364
+      ],
+      "sortedDims": [
+        3,
+        6.364,
+        6.364
+      ],
+      "centroid": [
+        25.394,
+        75.5,
+        107.938
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -55.86,
+        81.07,
+        174.23
+      ],
+      "mesh": {
+        "posOffset": 1048260,
+        "normOffset": 1048404,
+        "idxOffset": 1048476,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 101,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        43.849,
+        74,
+        83.119,
+        50.213,
+        77,
+        89.483
+      ],
+      "size": [
+        6.364,
+        3,
+        6.364
+      ],
+      "sortedDims": [
+        3,
+        6.364,
+        6.364
+      ],
+      "centroid": [
+        47.031,
+        75.5,
+        86.301
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -46.12,
+        81.07,
+        164.49
+      ],
+      "mesh": {
+        "posOffset": 1048548,
+        "normOffset": 1048692,
+        "idxOffset": 1048764,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 102,
+      "code": "G01",
+      "name": "G01 tall dock wall",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        76.164,
+        19,
+        137.071,
+        93.842,
+        71,
+        154.749
+      ],
+      "size": [
+        17.678,
+        52,
+        17.678
+      ],
+      "sortedDims": [
+        17.678,
+        17.678,
+        52
+      ],
+      "centroid": [
+        85.003,
+        45,
+        145.91
+      ],
+      "volume": 3432,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -29.03,
+        70.39,
+        191.32
+      ],
+      "mesh": {
+        "posOffset": 1048836,
+        "normOffset": 1048980,
+        "idxOffset": 1049052,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 103,
+      "code": "G03",
+      "name": "G03 dock ledge",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        70.861,
+        71,
+        131.768,
+        99.145,
+        74,
+        160.052
+      ],
+      "size": [
+        28.284,
+        3,
+        28.284
+      ],
+      "sortedDims": [
+        3,
+        28.284,
+        28.284
+      ],
+      "centroid": [
+        85.003,
+        72.5,
+        145.91
+      ],
+      "volume": 612,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -29.03,
+        80.02,
+        191.32
+      ],
+      "mesh": {
+        "posOffset": 1049124,
+        "normOffset": 1049268,
+        "idxOffset": 1049340,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 104,
+      "code": "G04",
+      "name": "G04 dock foot",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        77.225,
+        19,
+        138.131,
+        103.388,
+        22,
+        164.294
+      ],
+      "size": [
+        26.163,
+        3,
+        26.163
+      ],
+      "sortedDims": [
+        3,
+        26.163,
+        26.163
+      ],
+      "centroid": [
+        90.306,
+        20.5,
+        151.213
+      ],
+      "volume": 900,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -26.64,
+        61.82,
+        193.7
+      ],
+      "mesh": {
+        "posOffset": 1049412,
+        "normOffset": 1049556,
+        "idxOffset": 1049628,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 105,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        71.002,
+        74,
+        153.546,
+        77.366,
+        77,
+        159.91
+      ],
+      "size": [
+        6.364,
+        3,
+        6.364
+      ],
+      "sortedDims": [
+        3,
+        6.364,
+        6.364
+      ],
+      "centroid": [
+        74.184,
+        75.5,
+        156.728
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -33.9,
+        81.07,
+        196.18
+      ],
+      "mesh": {
+        "posOffset": 1049700,
+        "normOffset": 1049844,
+        "idxOffset": 1049916,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 106,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        92.64,
+        74,
+        131.909,
+        99.004,
+        77,
+        138.273
+      ],
+      "size": [
+        6.364,
+        3,
+        6.364
+      ],
+      "sortedDims": [
+        3,
+        6.364,
+        6.364
+      ],
+      "centroid": [
+        95.822,
+        75.5,
+        135.091
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -24.16,
+        81.07,
+        186.45
+      ],
+      "mesh": {
+        "posOffset": 1049988,
+        "normOffset": 1050132,
+        "idxOffset": 1050204,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 107,
+      "code": "G02",
+      "name": "G02 short dock wall",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -43.732,
+        19,
+        -157.652,
+        -21.546,
+        69,
+        -150.878
+      ],
+      "size": [
+        22.187,
+        50,
+        6.775
+      ],
+      "sortedDims": [
+        6.775,
+        22.187,
+        50
+      ],
+      "centroid": [
+        -32.639,
+        44,
+        -154.265
+      ],
+      "volume": 3300,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -81.97,
+        70.04,
+        56.24
+      ],
+      "mesh": {
+        "posOffset": 1050276,
+        "normOffset": 1050420,
+        "idxOffset": 1050492,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 108,
+      "code": "G03",
+      "name": "G03 dock ledge",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -49.902,
+        69,
+        -160.171,
+        -15.376,
+        72,
+        -148.358
+      ],
+      "size": [
+        34.525,
+        3,
+        11.813
+      ],
+      "sortedDims": [
+        3,
+        11.813,
+        34.525
+      ],
+      "centroid": [
+        -32.639,
+        70.5,
+        -154.265
+      ],
+      "volume": 612,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -81.97,
+        79.32,
+        56.24
+      ],
+      "mesh": {
+        "posOffset": 1050564,
+        "normOffset": 1050708,
+        "idxOffset": 1050780,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 109,
+      "code": "G04",
+      "name": "G04 dock foot",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -47.293,
+        19,
+        -154.958,
+        -20.589,
+        22,
+        -138.799
+      ],
+      "size": [
+        26.704,
+        3,
+        16.159
+      ],
+      "sortedDims": [
+        3,
+        16.159,
+        26.704
+      ],
+      "centroid": [
+        -33.941,
+        20.5,
+        -146.879
+      ],
+      "volume": 900,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -82.56,
+        61.82,
+        59.56
+      ],
+      "mesh": {
+        "posOffset": 1050852,
+        "normOffset": 1050996,
+        "idxOffset": 1051068,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 110,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -18.634,
+        72,
+        -154.658,
+        -14.638,
+        75,
+        -148.228
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -16.636,
+        73.5,
+        -151.443
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -74.77,
+        80.37,
+        57.51
+      ],
+      "mesh": {
+        "posOffset": 1051140,
+        "normOffset": 1051284,
+        "idxOffset": 1051356,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 111,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -50.64,
+        72,
+        -160.302,
+        -46.644,
+        75,
+        -153.872
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -48.642,
+        73.5,
+        -157.087
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -89.17,
+        80.37,
+        54.97
+      ],
+      "mesh": {
+        "posOffset": 1051428,
+        "normOffset": 1051572,
+        "idxOffset": 1051644,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 112,
+      "code": "G02",
+      "name": "G02 short dock wall",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -39.218,
+        19,
+        -183.257,
+        -17.031,
+        69,
+        -176.483
+      ],
+      "size": [
+        22.187,
+        50,
+        6.775
+      ],
+      "sortedDims": [
+        6.775,
+        22.187,
+        50
+      ],
+      "centroid": [
+        -28.124,
+        44,
+        -179.87
+      ],
+      "volume": 3300,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -79.94,
+        70.04,
+        44.71
+      ],
+      "mesh": {
+        "posOffset": 1051716,
+        "normOffset": 1051860,
+        "idxOffset": 1051932,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 113,
+      "code": "G03",
+      "name": "G03 dock ledge",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -45.387,
+        69,
+        -185.776,
+        -10.862,
+        72,
+        -173.963
+      ],
+      "size": [
+        34.525,
+        3,
+        11.813
+      ],
+      "sortedDims": [
+        3,
+        11.813,
+        34.525
+      ],
+      "centroid": [
+        -28.124,
+        70.5,
+        -179.87
+      ],
+      "volume": 612,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -79.94,
+        79.32,
+        44.71
+      ],
+      "mesh": {
+        "posOffset": 1052004,
+        "normOffset": 1052148,
+        "idxOffset": 1052220,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 114,
+      "code": "G04",
+      "name": "G04 dock foot",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -42.779,
+        19,
+        -180.563,
+        -16.075,
+        22,
+        -164.404
+      ],
+      "size": [
+        26.704,
+        3,
+        16.159
+      ],
+      "sortedDims": [
+        3,
+        16.159,
+        26.704
+      ],
+      "centroid": [
+        -29.427,
+        20.5,
+        -172.484
+      ],
+      "volume": 900,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -80.52,
+        61.82,
+        48.04
+      ],
+      "mesh": {
+        "posOffset": 1052292,
+        "normOffset": 1052436,
+        "idxOffset": 1052508,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 115,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -14.119,
+        72,
+        -180.263,
+        -10.123,
+        75,
+        -173.833
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -12.121,
+        73.5,
+        -177.048
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -72.74,
+        80.37,
+        45.98
+      ],
+      "mesh": {
+        "posOffset": 1052580,
+        "normOffset": 1052724,
+        "idxOffset": 1052796,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 116,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -46.126,
+        72,
+        -185.907,
+        -42.129,
+        75,
+        -179.477
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -44.127,
+        73.5,
+        -182.692
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -87.14,
+        80.37,
+        43.44
+      ],
+      "mesh": {
+        "posOffset": 1052868,
+        "normOffset": 1053012,
+        "idxOffset": 1053084,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 117,
+      "code": "G02",
+      "name": "G02 short dock wall",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -98.454,
+        19,
+        -157.652,
+        -76.268,
+        69,
+        -150.878
+      ],
+      "size": [
+        22.187,
+        50,
+        6.775
+      ],
+      "sortedDims": [
+        6.775,
+        22.187,
+        50
+      ],
+      "centroid": [
+        -87.361,
+        44,
+        -154.265
+      ],
+      "volume": 3300,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -106.59,
+        70.04,
+        56.24
+      ],
+      "mesh": {
+        "posOffset": 1053156,
+        "normOffset": 1053300,
+        "idxOffset": 1053372,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 118,
+      "code": "G03",
+      "name": "G03 dock ledge",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -104.624,
+        69,
+        -160.171,
+        -70.098,
+        72,
+        -148.358
+      ],
+      "size": [
+        34.525,
+        3,
+        11.813
+      ],
+      "sortedDims": [
+        3,
+        11.813,
+        34.525
+      ],
+      "centroid": [
+        -87.361,
+        70.5,
+        -154.265
+      ],
+      "volume": 612,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -106.59,
+        79.32,
+        56.24
+      ],
+      "mesh": {
+        "posOffset": 1053444,
+        "normOffset": 1053588,
+        "idxOffset": 1053660,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 119,
+      "code": "G04",
+      "name": "G04 dock foot",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -99.411,
+        19,
+        -154.958,
+        -72.707,
+        22,
+        -138.799
+      ],
+      "size": [
+        26.704,
+        3,
+        16.159
+      ],
+      "sortedDims": [
+        3,
+        16.159,
+        26.704
+      ],
+      "centroid": [
+        -86.059,
+        20.5,
+        -146.879
+      ],
+      "volume": 900,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -106.01,
+        61.82,
+        59.56
+      ],
+      "mesh": {
+        "posOffset": 1053732,
+        "normOffset": 1053876,
+        "idxOffset": 1053948,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 120,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -73.356,
+        72,
+        -160.302,
+        -69.36,
+        75,
+        -153.872
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -71.358,
+        73.5,
+        -157.087
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -99.39,
+        80.37,
+        54.97
+      ],
+      "mesh": {
+        "posOffset": 1054020,
+        "normOffset": 1054164,
+        "idxOffset": 1054236,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 121,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -105.362,
+        72,
+        -154.658,
+        -101.366,
+        75,
+        -148.228
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -103.364,
+        73.5,
+        -151.443
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -113.8,
+        80.37,
+        57.51
+      ],
+      "mesh": {
+        "posOffset": 1054308,
+        "normOffset": 1054452,
+        "idxOffset": 1054524,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 122,
+      "code": "G02",
+      "name": "G02 short dock wall",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -102.969,
+        19,
+        -183.257,
+        -80.782,
+        69,
+        -176.483
+      ],
+      "size": [
+        22.187,
+        50,
+        6.775
+      ],
+      "sortedDims": [
+        6.775,
+        22.187,
+        50
+      ],
+      "centroid": [
+        -91.876,
+        44,
+        -179.87
+      ],
+      "volume": 3300,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -108.63,
+        70.04,
+        44.71
+      ],
+      "mesh": {
+        "posOffset": 1054596,
+        "normOffset": 1054740,
+        "idxOffset": 1054812,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 123,
+      "code": "G03",
+      "name": "G03 dock ledge",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -109.138,
+        69,
+        -185.776,
+        -74.613,
+        72,
+        -173.963
+      ],
+      "size": [
+        34.525,
+        3,
+        11.813
+      ],
+      "sortedDims": [
+        3,
+        11.813,
+        34.525
+      ],
+      "centroid": [
+        -91.876,
+        70.5,
+        -179.87
+      ],
+      "volume": 612,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -108.63,
+        79.32,
+        44.71
+      ],
+      "mesh": {
+        "posOffset": 1054884,
+        "normOffset": 1055028,
+        "idxOffset": 1055100,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 124,
+      "code": "G04",
+      "name": "G04 dock foot",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -103.925,
+        19,
+        -180.563,
+        -77.221,
+        22,
+        -164.404
+      ],
+      "size": [
+        26.704,
+        3,
+        16.159
+      ],
+      "sortedDims": [
+        3,
+        16.159,
+        26.704
+      ],
+      "centroid": [
+        -90.573,
+        20.5,
+        -172.484
+      ],
+      "volume": 900,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -108.04,
+        61.82,
+        48.04
+      ],
+      "mesh": {
+        "posOffset": 1055172,
+        "normOffset": 1055316,
+        "idxOffset": 1055388,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 125,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -77.871,
+        72,
+        -185.907,
+        -73.874,
+        75,
+        -179.477
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -75.873,
+        73.5,
+        -182.692
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -101.43,
+        80.37,
+        43.44
+      ],
+      "mesh": {
+        "posOffset": 1055460,
+        "normOffset": 1055604,
+        "idxOffset": 1055676,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 126,
+      "code": "G05",
+      "name": "G05 dock fence",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -109.877,
+        72,
+        -180.263,
+        -105.881,
+        75,
+        -173.833
+      ],
+      "size": [
+        3.996,
+        3,
+        6.43
+      ],
+      "sortedDims": [
+        3,
+        3.996,
+        6.43
+      ],
+      "centroid": [
+        -107.879,
+        73.5,
+        -177.048
+      ],
+      "volume": 54,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -115.83,
+        80.37,
+        45.98
+      ],
+      "mesh": {
+        "posOffset": 1055748,
+        "normOffset": 1055892,
+        "idxOffset": 1055964,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 127,
+      "code": "P09",
+      "name": "P09 T receiver",
+      "group": "F",
+      "category": "print",
+      "bbox": [
+        -39.185,
+        79,
+        -179.116,
+        -19.017,
+        91,
+        -154.568
+      ],
+      "size": [
+        20.168,
+        12,
+        24.548
+      ],
+      "sortedDims": [
+        12,
+        20.168,
+        24.548
+      ],
+      "centroid": [
+        -29.101,
+        85,
+        -166.842
+      ],
+      "volume": 2871.52,
+      "vertCount": 72,
+      "triCount": 44,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        106.4,
+        177.29,
+        -69.92
+      ],
+      "mesh": {
+        "posOffset": 1056036,
+        "normOffset": 1056468,
+        "idxOffset": 1056684,
+        "idxCount": 132,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 128,
+      "code": "G06",
+      "name": "G06 drive collar",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -47.379,
+        72,
+        -184.065,
+        -13.384,
+        75,
+        -150.07
+      ],
+      "size": [
+        33.995,
+        3,
+        33.995
+      ],
+      "sortedDims": [
+        3,
+        33.995,
+        33.995
+      ],
+      "centroid": [
+        -30.382,
+        73.5,
+        -167.067
+      ],
+      "volume": 2357.57,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -80.95,
+        80.37,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1056948,
+        "normOffset": 1059828,
+        "idxOffset": 1061268,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 129,
+      "code": "G06",
+      "name": "G06 drive collar",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -47.379,
+        75,
+        -184.065,
+        -13.384,
+        78,
+        -150.07
+      ],
+      "size": [
+        33.995,
+        3,
+        33.995
+      ],
+      "sortedDims": [
+        3,
+        33.995,
+        33.995
+      ],
+      "centroid": [
+        -30.382,
+        76.5,
+        -167.067
+      ],
+      "volume": 2357.57,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -80.95,
+        97.42,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1063188,
+        "normOffset": 1066068,
+        "idxOffset": 1067508,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 130,
+      "code": "P11",
+      "name": "P11 bit ferrule",
+      "group": "G",
+      "category": "print",
+      "bbox": [
+        -36.381,
+        50,
+        -173.067,
+        -24.383,
+        79,
+        -161.068
+      ],
+      "size": [
+        11.998,
+        29,
+        11.998
+      ],
+      "sortedDims": [
+        11.998,
+        11.998,
+        29
+      ],
+      "centroid": [
+        -30.382,
+        64.5,
+        -167.067
+      ],
+      "volume": 2741.12,
+      "vertCount": 276,
+      "triCount": 180,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -80.95,
+        77.22,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1069428,
+        "normOffset": 1071084,
+        "idxOffset": 1071912,
+        "idxCount": 540,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 131,
+      "code": "REF",
+      "name": "REF bit 25 mm exposed",
+      "group": "G",
+      "category": "ref",
+      "bbox": [
+        -32.881,
+        25,
+        -169.567,
+        -27.882,
+        50,
+        -164.568
+      ],
+      "size": [
+        4.999,
+        25,
+        4.999
+      ],
+      "sortedDims": [
+        4.999,
+        4.999,
+        25
+      ],
+      "centroid": [
+        -30.382,
+        37.5,
+        -167.067
+      ],
+      "volume": 488.86,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -80.95,
+        67.77,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1072992,
+        "normOffset": 1074432,
+        "idxOffset": 1075152,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 132,
+      "code": "P09",
+      "name": "P09 T receiver",
+      "group": "F",
+      "category": "print",
+      "bbox": [
+        -100.983,
+        79,
+        -179.116,
+        -80.815,
+        91,
+        -154.568
+      ],
+      "size": [
+        20.168,
+        12,
+        24.548
+      ],
+      "sortedDims": [
+        12,
+        20.168,
+        24.548
+      ],
+      "centroid": [
+        -90.899,
+        85,
+        -166.842
+      ],
+      "volume": 2871.52,
+      "vertCount": 72,
+      "triCount": 44,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        78.6,
+        177.29,
+        -69.92
+      ],
+      "mesh": {
+        "posOffset": 1076088,
+        "normOffset": 1076520,
+        "idxOffset": 1076736,
+        "idxCount": 132,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 133,
+      "code": "G06",
+      "name": "G06 drive collar",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -106.616,
+        72,
+        -184.065,
+        -72.621,
+        75,
+        -150.07
+      ],
+      "size": [
+        33.995,
+        3,
+        33.995
+      ],
+      "sortedDims": [
+        3,
+        33.995,
+        33.995
+      ],
+      "centroid": [
+        -89.618,
+        73.5,
+        -167.067
+      ],
+      "volume": 2357.57,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -107.61,
+        112.37,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1077000,
+        "normOffset": 1079880,
+        "idxOffset": 1081320,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 134,
+      "code": "G06",
+      "name": "G06 drive collar",
+      "group": "G",
+      "category": "laser",
+      "bbox": [
+        -106.616,
+        75,
+        -184.065,
+        -72.621,
+        78,
+        -150.07
+      ],
+      "size": [
+        33.995,
+        3,
+        33.995
+      ],
+      "sortedDims": [
+        3,
+        33.995,
+        33.995
+      ],
+      "centroid": [
+        -89.618,
+        76.5,
+        -167.067
+      ],
+      "volume": 2357.57,
+      "vertCount": 480,
+      "triCount": 320,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -107.61,
+        129.42,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1083240,
+        "normOffset": 1086120,
+        "idxOffset": 1087560,
+        "idxCount": 960,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 135,
+      "code": "P11",
+      "name": "P11 bit ferrule",
+      "group": "G",
+      "category": "print",
+      "bbox": [
+        -95.617,
+        50,
+        -173.067,
+        -83.619,
+        79,
+        -161.068
+      ],
+      "size": [
+        11.998,
+        29,
+        11.998
+      ],
+      "sortedDims": [
+        11.998,
+        11.998,
+        29
+      ],
+      "centroid": [
+        -89.618,
+        64.5,
+        -167.067
+      ],
+      "volume": 2741.12,
+      "vertCount": 276,
+      "triCount": 180,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -107.61,
+        77.22,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1089480,
+        "normOffset": 1091136,
+        "idxOffset": 1091964,
+        "idxCount": 540,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 136,
+      "code": "REF",
+      "name": "REF bit 25 mm exposed",
+      "group": "G",
+      "category": "ref",
+      "bbox": [
+        -92.118,
+        25,
+        -169.567,
+        -87.119,
+        50,
+        -164.568
+      ],
+      "size": [
+        4.999,
+        25,
+        4.999
+      ],
+      "sortedDims": [
+        4.999,
+        4.999,
+        25
+      ],
+      "centroid": [
+        -89.618,
+        37.5,
+        -167.067
+      ],
+      "volume": 488.86,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        -107.61,
+        67.77,
+        50.48
+      ],
+      "mesh": {
+        "posOffset": 1093044,
+        "normOffset": 1094484,
+        "idxOffset": 1095204,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 137,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        31.5,
+        19,
+        12.907,
+        138.5,
+        22,
+        18.907
+      ],
+      "size": [
+        107,
+        3,
+        6
+      ],
+      "sortedDims": [
+        3,
+        6,
+        107
+      ],
+      "centroid": [
+        85,
+        20.5,
+        15.907
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        82.7,
+        67.52,
+        -59.14
+      ],
+      "mesh": {
+        "posOffset": 1096140,
+        "normOffset": 1097004,
+        "idxOffset": 1097436,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 138,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        31.5,
+        22,
+        12.907,
+        138.5,
+        25,
+        18.907
+      ],
+      "size": [
+        107,
+        3,
+        6
+      ],
+      "sortedDims": [
+        3,
+        6,
+        107
+      ],
+      "centroid": [
+        85,
+        23.5,
+        15.907
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        82.7,
+        68.57,
+        -59.14
+      ],
+      "mesh": {
+        "posOffset": 1097988,
+        "normOffset": 1098852,
+        "idxOffset": 1099284,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 139,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        31.5,
+        25,
+        12.907,
+        138.5,
+        28,
+        18.907
+      ],
+      "size": [
+        107,
+        3,
+        6
+      ],
+      "sortedDims": [
+        3,
+        6,
+        107
+      ],
+      "centroid": [
+        85,
+        26.5,
+        15.907
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        82.7,
+        69.62,
+        -59.14
+      ],
+      "mesh": {
+        "posOffset": 1099836,
+        "normOffset": 1100700,
+        "idxOffset": 1101132,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 140,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        31.5,
+        19,
+        -17.093,
+        138.5,
+        22,
+        -11.093
+      ],
+      "size": [
+        107,
+        3,
+        6
+      ],
+      "sortedDims": [
+        3,
+        6,
+        107
+      ],
+      "centroid": [
+        85,
+        20.5,
+        -14.093
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        82.7,
+        67.52,
+        -72.64
+      ],
+      "mesh": {
+        "posOffset": 1101684,
+        "normOffset": 1102548,
+        "idxOffset": 1102980,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 141,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        31.5,
+        22,
+        -17.093,
+        138.5,
+        25,
+        -11.093
+      ],
+      "size": [
+        107,
+        3,
+        6
+      ],
+      "sortedDims": [
+        3,
+        6,
+        107
+      ],
+      "centroid": [
+        85,
+        23.5,
+        -14.093
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        82.7,
+        68.57,
+        -72.64
+      ],
+      "mesh": {
+        "posOffset": 1103532,
+        "normOffset": 1104396,
+        "idxOffset": 1104828,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 142,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        31.5,
+        25,
+        -17.093,
+        138.5,
+        28,
+        -11.093
+      ],
+      "size": [
+        107,
+        3,
+        6
+      ],
+      "sortedDims": [
+        3,
+        6,
+        107
+      ],
+      "centroid": [
+        85,
+        26.5,
+        -14.093
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        82.7,
+        69.62,
+        -72.64
+      ],
+      "mesh": {
+        "posOffset": 1105380,
+        "normOffset": 1106244,
+        "idxOffset": 1106676,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 143,
+      "code": "H11",
+      "name": "H11 flat BO pad",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        57,
+        19,
+        -10.793,
+        127,
+        22,
+        12.607
+      ],
+      "size": [
+        70,
+        3,
+        23.4
+      ],
+      "sortedDims": [
+        3,
+        23.4,
+        70
+      ],
+      "centroid": [
+        92,
+        20.5,
+        0.907
+      ],
+      "volume": 4903.08,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        85.85,
+        67.52,
+        -65.89
+      ],
+      "mesh": {
+        "posOffset": 1107228,
+        "normOffset": 1108092,
+        "idxOffset": 1108524,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 144,
+      "code": "P13",
+      "name": "P13 removable BO stop",
+      "group": "H",
+      "category": "print",
+      "bbox": [
+        48.5,
+        16.4,
+        -10.793,
+        56.5,
+        31,
+        12.607
+      ],
+      "size": [
+        8,
+        14.6,
+        23.4
+      ],
+      "sortedDims": [
+        8,
+        14.6,
+        23.4
+      ],
+      "centroid": [
+        52.5,
+        23.7,
+        0.907
+      ],
+      "volume": 2332.28,
+      "vertCount": 816,
+      "triCount": 540,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        68.08,
+        68.64,
+        -65.89
+      ],
+      "mesh": {
+        "posOffset": 1109076,
+        "normOffset": 1113972,
+        "idxOffset": 1116420,
+        "idxCount": 1620,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 145,
+      "code": "P13",
+      "name": "P13 removable BO stop",
+      "group": "H",
+      "category": "print",
+      "bbox": [
+        127.5,
+        16.4,
+        -10.793,
+        135.5,
+        31,
+        12.607
+      ],
+      "size": [
+        8,
+        14.6,
+        23.4
+      ],
+      "sortedDims": [
+        8,
+        14.6,
+        23.4
+      ],
+      "centroid": [
+        131.5,
+        23.7,
+        0.907
+      ],
+      "volume": 2332.29,
+      "vertCount": 816,
+      "triCount": 540,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        103.63,
+        68.64,
+        -65.89
+      ],
+      "mesh": {
+        "posOffset": 1119660,
+        "normOffset": 1124556,
+        "idxOffset": 1127004,
+        "idxCount": 1620,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 146,
+      "code": "REF",
+      "name": "REF BO motor 1 - VIGOR",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        57,
+        22,
+        -10.243,
+        127,
+        42,
+        12.057
+      ],
+      "size": [
+        70,
+        20,
+        22.3
+      ],
+      "sortedDims": [
+        20,
+        22.3,
+        70
+      ],
+      "centroid": [
+        92,
+        32,
+        0.907
+      ],
+      "volume": 31056.23,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        85.85,
+        71.54,
+        -65.89
+      ],
+      "mesh": {
+        "posOffset": 1130244,
+        "normOffset": 1131108,
+        "idxOffset": 1131540,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 147,
+      "code": "REF",
+      "name": "REF output shaft 1",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        111.4,
+        42,
+        -1.693,
+        116.6,
+        50,
+        3.507
+      ],
+      "size": [
+        5.2,
+        8,
+        5.2
+      ],
+      "sortedDims": [
+        5.2,
+        5.2,
+        8
+      ],
+      "centroid": [
+        114,
+        46,
+        0.907
+      ],
+      "volume": 169.2,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        95.75,
+        76.44,
+        -65.89
+      ],
+      "mesh": {
+        "posOffset": 1132092,
+        "normOffset": 1133532,
+        "idxOffset": 1134252,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 148,
+      "code": "REF",
+      "name": "REF case screw 1",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        90.3,
+        42,
+        5.207,
+        93.7,
+        43.2,
+        8.607
+      ],
+      "size": [
+        3.4,
+        1.2,
+        3.4
+      ],
+      "sortedDims": [
+        1.2,
+        3.4,
+        3.4
+      ],
+      "centroid": [
+        92,
+        42.6,
+        6.907
+      ],
+      "volume": 10.85,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        85.85,
+        75.25,
+        -63.19
+      ],
+      "mesh": {
+        "posOffset": 1135188,
+        "normOffset": 1136628,
+        "idxOffset": 1137348,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 149,
+      "code": "REF",
+      "name": "REF case screw 1",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        90.3,
+        42,
+        -6.793,
+        93.7,
+        43.2,
+        -3.393
+      ],
+      "size": [
+        3.4,
+        1.2,
+        3.4
+      ],
+      "sortedDims": [
+        1.2,
+        3.4,
+        3.4
+      ],
+      "centroid": [
+        92,
+        42.6,
+        -5.093
+      ],
+      "volume": 10.85,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        85.85,
+        75.25,
+        -68.59
+      ],
+      "mesh": {
+        "posOffset": 1138284,
+        "normOffset": 1139724,
+        "idxOffset": 1140444,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 150,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        19.895,
+        19,
+        -111.442,
+        107.098,
+        22,
+        -41.647
+      ],
+      "size": [
+        87.203,
+        3,
+        69.795
+      ],
+      "sortedDims": [
+        3,
+        69.795,
+        87.203
+      ],
+      "centroid": [
+        63.496,
+        20.5,
+        -76.544
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        73.03,
+        67.52,
+        -100.74
+      ],
+      "mesh": {
+        "posOffset": 1141380,
+        "normOffset": 1142244,
+        "idxOffset": 1142676,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 151,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        19.895,
+        22,
+        -111.442,
+        107.098,
+        25,
+        -41.647
+      ],
+      "size": [
+        87.203,
+        3,
+        69.795
+      ],
+      "sortedDims": [
+        3,
+        69.795,
+        87.203
+      ],
+      "centroid": [
+        63.496,
+        23.5,
+        -76.544
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        73.03,
+        68.57,
+        -100.74
+      ],
+      "mesh": {
+        "posOffset": 1143228,
+        "normOffset": 1144092,
+        "idxOffset": 1144524,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 152,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        19.895,
+        25,
+        -111.442,
+        107.098,
+        28,
+        -41.647
+      ],
+      "size": [
+        87.203,
+        3,
+        69.795
+      ],
+      "sortedDims": [
+        3,
+        69.795,
+        87.203
+      ],
+      "centroid": [
+        63.496,
+        26.5,
+        -76.544
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        73.03,
+        69.62,
+        -100.74
+      ],
+      "mesh": {
+        "posOffset": 1145076,
+        "normOffset": 1145940,
+        "idxOffset": 1146372,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 153,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        1.425,
+        19,
+        -135.082,
+        88.628,
+        22,
+        -65.287
+      ],
+      "size": [
+        87.203,
+        3,
+        69.795
+      ],
+      "sortedDims": [
+        3,
+        69.795,
+        87.203
+      ],
+      "centroid": [
+        45.027,
+        20.5,
+        -100.184
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        64.72,
+        67.52,
+        -111.38
+      ],
+      "mesh": {
+        "posOffset": 1146924,
+        "normOffset": 1147788,
+        "idxOffset": 1148220,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 154,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        1.425,
+        22,
+        -135.082,
+        88.628,
+        25,
+        -65.287
+      ],
+      "size": [
+        87.203,
+        3,
+        69.795
+      ],
+      "sortedDims": [
+        3,
+        69.795,
+        87.203
+      ],
+      "centroid": [
+        45.027,
+        23.5,
+        -100.184
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        64.72,
+        68.57,
+        -111.38
+      ],
+      "mesh": {
+        "posOffset": 1148772,
+        "normOffset": 1149636,
+        "idxOffset": 1150068,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 155,
+      "code": "H01",
+      "name": "H01 fixture rail",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        1.425,
+        25,
+        -135.082,
+        88.628,
+        28,
+        -65.287
+      ],
+      "size": [
+        87.203,
+        3,
+        69.795
+      ],
+      "sortedDims": [
+        3,
+        69.795,
+        87.203
+      ],
+      "centroid": [
+        45.027,
+        26.5,
+        -100.184
+      ],
+      "volume": 1923.27,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        64.72,
+        69.62,
+        -111.38
+      ],
+      "mesh": {
+        "posOffset": 1150620,
+        "normOffset": 1151484,
+        "idxOffset": 1151916,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 156,
+      "code": "H02",
+      "name": "H02 shuttle",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        23.045,
+        19,
+        -124.788,
+        96.511,
+        22,
+        -60.56
+      ],
+      "size": [
+        73.466,
+        3,
+        64.228
+      ],
+      "sortedDims": [
+        3,
+        64.228,
+        73.466
+      ],
+      "centroid": [
+        59.778,
+        20.5,
+        -92.674
+      ],
+      "volume": 5394.48,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        71.35,
+        67.52,
+        -108
+      ],
+      "mesh": {
+        "posOffset": 1152468,
+        "normOffset": 1153332,
+        "idxOffset": 1153764,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 157,
+      "code": "H03",
+      "name": "H03 end jaw",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        22.667,
+        22,
+        -79.486,
+        38.576,
+        25,
+        -60.303
+      ],
+      "size": [
+        15.909,
+        3,
+        19.183
+      ],
+      "sortedDims": [
+        3,
+        15.909,
+        19.183
+      ],
+      "centroid": [
+        30.621,
+        23.5,
+        -69.894
+      ],
+      "volume": 198,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        58.23,
+        68.57,
+        -97.75
+      ],
+      "mesh": {
+        "posOffset": 1154316,
+        "normOffset": 1154460,
+        "idxOffset": 1154532,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 158,
+      "code": "H03",
+      "name": "H03 end jaw",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        80.98,
+        22,
+        -125.045,
+        96.888,
+        25,
+        -105.862
+      ],
+      "size": [
+        15.909,
+        3,
+        19.183
+      ],
+      "sortedDims": [
+        3,
+        15.909,
+        19.183
+      ],
+      "centroid": [
+        88.934,
+        23.5,
+        -115.453
+      ],
+      "volume": 198,
+      "vertCount": 24,
+      "triCount": 12,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        84.48,
+        68.57,
+        -118.25
+      ],
+      "mesh": {
+        "posOffset": 1154604,
+        "normOffset": 1154748,
+        "idxOffset": 1154820,
+        "idxCount": 36,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 159,
+      "code": "REF",
+      "name": "REF BO motor 2 - VIGOR",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        26.545,
+        22,
+        -121.796,
+        93.01,
+        42,
+        -63.552
+      ],
+      "size": [
+        66.464,
+        20,
+        58.243
+      ],
+      "sortedDims": [
+        20,
+        58.243,
+        66.464
+      ],
+      "centroid": [
+        59.778,
+        32,
+        -92.674
+      ],
+      "volume": 31056.23,
+      "vertCount": 144,
+      "triCount": 92,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        71.35,
+        71.54,
+        -108
+      ],
+      "mesh": {
+        "posOffset": 1154892,
+        "normOffset": 1155756,
+        "idxOffset": 1156188,
+        "idxCount": 276,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 160,
+      "code": "REF",
+      "name": "REF output shaft 2",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        74.515,
+        42,
+        -108.817,
+        79.712,
+        50,
+        -103.62
+      ],
+      "size": [
+        5.197,
+        8,
+        5.197
+      ],
+      "sortedDims": [
+        5.197,
+        5.197,
+        8
+      ],
+      "centroid": [
+        77.114,
+        46,
+        -106.218
+      ],
+      "volume": 169.2,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        110,
+        0
+      ],
+      "explodeVec": [
+        79.16,
+        76.44,
+        -114.09
+      ],
+      "mesh": {
+        "posOffset": 1156740,
+        "normOffset": 1158180,
+        "idxOffset": 1158900,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 161,
+      "code": "REF",
+      "name": "REF case screw 2",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        61.773,
+        42,
+        -89.645,
+        65.171,
+        43.2,
+        -86.247
+      ],
+      "size": [
+        3.398,
+        1.2,
+        3.398
+      ],
+      "sortedDims": [
+        1.2,
+        3.398,
+        3.398
+      ],
+      "centroid": [
+        63.472,
+        42.6,
+        -87.946
+      ],
+      "volume": 10.85,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        73.02,
+        75.25,
+        -105.87
+      ],
+      "mesh": {
+        "posOffset": 1159836,
+        "normOffset": 1161276,
+        "idxOffset": 1161996,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 162,
+      "code": "REF",
+      "name": "REF case screw 2",
+      "group": "H",
+      "category": "ref",
+      "bbox": [
+        54.385,
+        42,
+        -99.101,
+        57.783,
+        43.2,
+        -95.703
+      ],
+      "size": [
+        3.398,
+        1.2,
+        3.398
+      ],
+      "sortedDims": [
+        1.2,
+        3.398,
+        3.398
+      ],
+      "centroid": [
+        56.084,
+        42.6,
+        -97.402
+      ],
+      "volume": 10.85,
+      "vertCount": 240,
+      "triCount": 156,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        69.69,
+        75.25,
+        -110.13
+      ],
+      "mesh": {
+        "posOffset": 1162932,
+        "normOffset": 1164372,
+        "idxOffset": 1165092,
+        "idxCount": 468,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 163,
+      "code": "H09",
+      "name": "H09 screw tray",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        92,
+        19,
+        18.907,
+        138,
+        22,
+        39.907
+      ],
+      "size": [
+        46,
+        3,
+        21
+      ],
+      "sortedDims": [
+        3,
+        21,
+        46
+      ],
+      "centroid": [
+        115,
+        20.5,
+        29.407
+      ],
+      "volume": 1065.25,
+      "vertCount": 288,
+      "triCount": 192,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        96.2,
+        67.52,
+        -53.06
+      ],
+      "mesh": {
+        "posOffset": 1166028,
+        "normOffset": 1167756,
+        "idxOffset": 1168620,
+        "idxCount": 576,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 164,
+      "code": "H09",
+      "name": "H09 screw tray",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        92,
+        22,
+        18.907,
+        138,
+        25,
+        39.907
+      ],
+      "size": [
+        46,
+        3,
+        21
+      ],
+      "sortedDims": [
+        3,
+        21,
+        46
+      ],
+      "centroid": [
+        115,
+        23.5,
+        29.407
+      ],
+      "volume": 1065.25,
+      "vertCount": 288,
+      "triCount": 192,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        96.2,
+        68.57,
+        -53.06
+      ],
+      "mesh": {
+        "posOffset": 1169772,
+        "normOffset": 1171500,
+        "idxOffset": 1172364,
+        "idxCount": 576,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 165,
+      "code": "H04",
+      "name": "H04 twin gear nest",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        -9.634,
+        19,
+        -177.136,
+        66.509,
+        22,
+        -115.42
+      ],
+      "size": [
+        76.142,
+        3,
+        61.716
+      ],
+      "sortedDims": [
+        3,
+        61.716,
+        76.142
+      ],
+      "centroid": [
+        28.437,
+        20.5,
+        -146.278
+      ],
+      "volume": 4004.01,
+      "vertCount": 1644,
+      "triCount": 1100,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        57.25,
+        67.52,
+        -132.12
+      ],
+      "mesh": {
+        "posOffset": 1173516,
+        "normOffset": 1183380,
+        "idxOffset": 1188312,
+        "idxCount": 3300,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 166,
+      "code": "H04",
+      "name": "H04 twin gear nest",
+      "group": "H",
+      "category": "laser",
+      "bbox": [
+        -9.634,
+        22,
+        -177.136,
+        66.509,
+        25,
+        -115.42
+      ],
+      "size": [
+        76.142,
+        3,
+        61.716
+      ],
+      "sortedDims": [
+        3,
+        61.716,
+        76.142
+      ],
+      "centroid": [
+        28.437,
+        23.5,
+        -146.278
+      ],
+      "volume": 4004.01,
+      "vertCount": 1644,
+      "triCount": 1100,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        57.25,
+        84.57,
+        -132.12
+      ],
+      "mesh": {
+        "posOffset": 1194912,
+        "normOffset": 1204776,
+        "idxOffset": 1209708,
+        "idxCount": 3300,
+        "indexType": "u16"
+      }
+    },
+    {
+      "index": 167,
+      "code": "P12",
+      "name": "P12 lid stud",
+      "group": "H",
+      "category": "print",
+      "bbox": [
+        -125,
+        19,
+        120.907,
+        -115,
+        28,
+        130.907
+      ],
+      "size": [
+        10,
+        9,
+        10
+      ],
+      "sortedDims": [
+        9,
+        10,
+        10
+      ],
+      "centroid": [
+        -120,
+        23.5,
+        125.907
+      ],
+      "volume": 304.48,
+      "vertCount": 480,
+      "triCount": 316,
+      "insertVec": [
+        0,
+        115,
+        0
+      ],
+      "explodeVec": [
+        -9.55,
+        68.57,
+        -9.64
+      ],
+      "mesh": {
+        "posOffset": 1216308,
+        "normOffset": 1219188,
+        "idxOffset": 1220628,
+        "idxCount": 948,
+        "indexType": "u16"
+      }
+    }
+  ]
+}

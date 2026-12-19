@@ -1,0 +1,5 @@
+GD001-Glyph-C3 28 contacts, symbol pin maps match. All numbers present.
+GM005-LimitSwitch 3 contacts, symbol pin maps match. All numbers present.
+GM010-TB6612FNG 17 contacts, symbol pin maps match. All numbers present.
+GM015-DC-DC-BUCK 4 contacts, symbol pin maps match. All numbers present.
+43 loaded of 43

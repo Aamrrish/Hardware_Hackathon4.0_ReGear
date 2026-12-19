@@ -1,0 +1,35 @@
+Event or module ID,Inventory,Limit,Allocated maximum,Remaining,Use
+GEA005,Tower Pro MG995,1,1,0,J8 external lift
+GEC018,DC jack with terminal,1,1,0,External adapter to GM015
+GEC025,Male single row strip,1,1,0,33 contacts in 11 cuts for J2–J5 and J8–J14
+GEC024,Female single row strip,1,1,0,U1 sockets 12 and 16 contacts plus cutting losses
+GEC019,Female two-pin JST cable,1,0,1,Unused
+GES010,IR sensor,1,0,1,Omitted
+GEC026,Male to female jumper,20,8,12,J11–J14 female end on PCB. Trim other ends for switch tabs
+GEC023,Female to female jumper,20,14,6,J2 and J3 links plus six leads to each existing driver
+GEID005,Buzzer,1,0,1,Omitted to preserve all GPIO functions
+GEH005,M3 brass insert 5 mm,5,0,5,Reserved for mechanics
+GEIN006,Limit switch,4,4,0,External dry contacts at J11–J14
+GEID009,WS2812B bare LED,5,0,5,Unused
+GEC034,2×40 female strip,1,0,1,Reserve
+GEC035,2×40 male strip,1,1,0,Recover 28 pins for the supplied bare GD001
+GEE022,220 µF 50 V radial capacitor,2,2,0,C1 C2
+GEE036,1 µF SMD capacitor,5,0,5,Unused
+GEE045,10 kΩ through-hole resistor,10,8,2,R1 R3 R5–R10. Two spare
+GEA011,28BYJ-48 with its ULN2003 board,2,2,0,Both kits external. J4 and J5 each have 5V IN1 IN2 IN3 IN4 GND
+GEC040,Red hookup wire in cm,100,30,70,Budget 15 cm each for jack to buck and buck to J1
+GEC043,Black hookup wire in cm,100,30,70,Budget 15 cm each for jack to buck and buck to J1
+GEP018,18650 Li-ion cell,1,0,1,Keep disconnected
+GEP019,12 V 2 A adapter,1,1,0,Only into the external buck via jack
+GEH018,M3×6 screw,20,4,16,Mounting allowance subject to stack height
+GEH019,M3 hex nut,15,4,11,Mounting allowance
+GEH034,Spring 5×10 mm,5,0,5,Mechanics only
+-,Round push button,2,0,2,Unused
+-,Panel DC jack,1,0,1,Unused
+-,Male to male jumper,20,0,20,Unused
+HH4-GM015,G-MOD buck SY81103,1,1,0,External. Adjust to 5.00 V
+GD001,GLYPH C3 without headers,1,1,0,U1 socketed
+GEA001,BO single-shaft motor,2,0,2,Mechanical donors only
+HH4-GM010-NOH,TB6612FNG without headers,1,0,1,Excluded
+GEA003,MG90S,2,1,1,J9 external. Second unit spare. J10 empty
+-,Through-hole diodes exception,2,0,2,No diodes fitted or required

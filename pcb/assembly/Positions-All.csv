@@ -1,0 +1,23 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","220u 50V","CP_Radial_D10.0mm_P5.00mm",58.000000,23.000000,180.000000,top
+"C2","220u 50V","CP_Radial_D10.0mm_P5.00mm",71.000000,23.000000,180.000000,top
+"J2","RUN LINK","PinHeader_1x02_P2.54mm_Vertical",43.539999,16.000000,-90.000000,top
+"J3","B4 LINK","PinHeader_1x02_P2.54mm_Vertical",63.000000,50.000000,90.000000,top
+"J4","BASE","PinHeader_1x06_P2.54mm_Vertical",37.000000,6.000000,90.000000,top
+"J5","SPINDLE","PinHeader_1x06_P2.54mm_Vertical",57.500000,6.000000,90.000000,top
+"J8","SERVO 1","PinHeader_1x03_P2.54mm_Vertical",82.000000,46.000000,-90.000000,top
+"J9","SERVO 2","PinHeader_1x03_P2.54mm_Vertical",82.000000,39.000000,-90.000000,top
+"J10","SERVO 3","PinHeader_1x03_P2.54mm_Vertical",82.000000,32.000000,-90.000000,top
+"J11","BASE","PinHeader_1x02_P2.54mm_Vertical",37.000000,58.000000,90.000000,top
+"J12","HEIGHT","PinHeader_1x02_P2.54mm_Vertical",45.000000,58.000000,90.000000,top
+"J13","SEAT","PinHeader_1x02_P2.54mm_Vertical",53.000000,58.000000,90.000000,top
+"J14","ID","PinHeader_1x02_P2.54mm_Vertical",61.000000,58.000000,90.000000,top
+"R1","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",37.000000,51.000000,-90.000000,top
+"R3","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",43.250000,51.000000,-90.000000,top
+"R5","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",49.500000,51.000000,-90.000000,top
+"R6","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",55.750000,51.000000,-90.000000,top
+"R7","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",60.000000,45.000000,0.000000,top
+"R8","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",60.000000,39.000000,0.000000,top
+"R9","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",60.000000,33.000000,0.000000,top
+"R10","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",38.000000,32.000000,0.000000,top
+"U1","GD001 GLYPH C3","Glyph_C3",11.000000,45.500000,0.000000,top

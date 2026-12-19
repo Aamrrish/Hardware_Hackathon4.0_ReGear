@@ -1,0 +1,5 @@
+Rev E • seven plot layers referenced, complete Gerber trailers, two metric Excellon files, one job file.
+Profile centerline is an 86 × 62 mm closed eight-segment path with 2 mm corner chamfers.
+107 plated holes including 24 vias. Four unplated 3.2 mm M3 holes at specified positions.
+The 86.1 × 62.1 mm plot bounding box in the job includes the 0.10 mm profile pen.
+Fabrication ZIP verified. No assembly orders, stencil or paste layers.

@@ -1,0 +1,10 @@
+[workspace]
+name = "r7-ros"
+channels = ["conda-forge","robostack-jazzy"]
+platforms = ["win-64"]
+
+[dependencies]
+ros-jazzy-ros-base = "*"
+ros-jazzy-sensor-msgs = "*"
+ros-jazzy-robot-state-publisher = "*"
+ros-jazzy-xacro = "*"

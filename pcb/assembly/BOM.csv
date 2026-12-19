@@ -1,0 +1,11 @@
+References,Part,Qty,Unit,Event ID,Manufacturer or brand,Manufacturer part or model,Fit and use
+U1,GLYPH C3,1,module,GD001,PCB Cupid,GD001,Use the supplied board with USB facing the bottom
+U1 carrier side,Female 2.54 mm,1,strip,GEC024,Unspecified,Unknown,12 + 16 socket positions
+U1 module side,Male 2.54 mm,1,double strip,GEC035,Unspecified,Unknown,Use 28 contacts from the 2x40 strip
+J2 J3 J11 J12 J13 J14,Male 2.54 mm,6,2-pin cuts,GEC025,Unspecified,Unknown,12 pins
+J8 J9 J10,Male 2.54 mm,3,3-pin cuts,GEC025,Unspecified,Unknown,9 pins
+J4 J5,Male 2.54 mm,2,6-pin cuts,GEC025,Unspecified,Unknown,12 pins
+C1 C2,220 uF 50 V,2,pieces,GEE022,Unspecified,Unknown,Radial 10 mm diameter 5 mm pitch positive pad 1
+R1 R3 R5–R10,10 kOhm,8,pieces,GEE045,Unspecified,Unknown,Axial 6.3 x 2.5 mm body 10.16 mm pitch
+J1,Red and black kit wires,1,pair,GEC040 + GEC043,Unspecified,Unknown,Solder directly to holes. No terminal
+J2 J3,Removable F-F patch leads,2,leads,GEC023,Unspecified,Unknown,Included in 14 allocated F-F leads

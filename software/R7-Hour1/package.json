@@ -1,0 +1,14 @@
+{
+  "name": "r7-hour1",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/arm.js --bundle --loader:.gz=binary --format=esm --minify --outfile=web/arm.js"
+  },
+  "dependencies": {
+    "three": "0.176.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "playwright-core": "1.55.0"
+  }
+}
