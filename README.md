@@ -1,6 +1,6 @@
-# Lazarus — Automatic Assembler & Disassembler (ReGear R7)
+# ReGear (R7) — Automatic Assembler & Disassembler
 
-**Repository:** `Hardware_Hackathon4.0_Lazarus` · **Team LAZARUS (Team 25)** · *PCB Cupid Hardware Hackathon 4.0*
+**Repository:** `Hardware_Hackathon4.0_ReGear` · **Team LAZARUS (Team 25)** · *PCB Cupid Hardware Hackathon 4.0*
 
 > A supervised tabletop robotic workcell that **automatically disassembles, replaces worn gears inside, and reassembles** single-shaft BO geared motors using a laser-cut 4-bar parallel linkage arm, interchangeable T-slot tools (screwdriver & spring-return gripper), a custom 2-layer KiCad Rev E ESP32-C3 carrier PCB, and an offline 3D simulator & commissioning console.
 
@@ -12,7 +12,7 @@
 
 Small DC geared motors (such as ubiquitous yellow **VIGOR BO** gearbox motors used in robotics kits, schools, and maker labs) frequently fail due to a single stripped internal plastic gear. Because manual disassembly is tedious and small screws/gears are easily lost, millions of otherwise functional motors are discarded as **e-waste** instead of being repaired.
 
-**Lazarus (ReGear R7)** demonstrates a low-cost, desktop **circular-repair automation cell** built from `3 mm` laser-cut sheet stock, 3D-printed PLA gears/couplers, and an ESP32-C3 controller that can:
+**ReGear (R7)** demonstrates a low-cost, desktop **circular-repair automation cell** built from `3 mm` laser-cut sheet stock, 3D-printed PLA gears/couplers, and an ESP32-C3 controller that can:
 1. Unscrew captive gearbox housing screws and park them in a dedicated tray,
 2. Swap automatically from a hex driver to a spring-return gripper via a T-slot tool changer,
 3. Lift and park the motor cover, remove the worn gear to a nest, drop in a donor gear,

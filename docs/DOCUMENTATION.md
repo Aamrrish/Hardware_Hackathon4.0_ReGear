@@ -1,6 +1,6 @@
-# Lazarus — Technical Documentation (ReGear R7)
+# ReGear (R7) — Technical Documentation
 
-Complete engineering reference for the **Lazarus Automatic Assembler & Disassembler** (ReGear R7 mechanical platform + Rev E ESP32-C3 carrier PCB + R7-Hour1/R7-Studio software).
+Complete engineering reference for **ReGear (R7) — Automatic Assembler & Disassembler** (Team LAZARUS / Team 25 · ReGear R7 mechanical platform + Rev E ESP32-C3 carrier PCB + R7-Hour1/R7-Studio software).
 
 ---
 
