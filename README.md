@@ -151,11 +151,18 @@ ReGear (R7) is built around the core requirements of modern **smart manufacturin
 
 ## 10. Project Photos & Previews
 
+### Built Hardware Prototype (Clear 3 mm Laser-Cut Acrylic + PLA Gears)
+| Side View (4-Bar Linkage, 36T Lift & Yaw) | Front View (Wrist Stepper & Parallel Arm) | Overhead View (Work Deck & BO Motor Jig) |
+| :---: | :---: | :---: |
+| ![Prototype Side](media/photos/01-prototype-side-view.jpeg) | ![Prototype Front](media/photos/02-prototype-front-view.jpeg) | ![Prototype Top](media/photos/03-prototype-top-view.jpeg) |
+
+### PCB, Laser Sheet & 3D CAD Previews
 | PCB Top (`Rev E`) | Final Laser Sheet (`Team_25.dxf`) | 3D Full Assembly (`168` Parts) |
 | :---: | :---: | :---: |
 | ![PCB Top](docs/previews/pcb-top.png) | ![Laser Sheet](docs/previews/laser-sheet-lightburn.jpeg) | ![Full Assembly](docs/previews/assembly/verify-step-168.png) |
 
-*(Additional hardware & team photos live in [`media/photos/`](media/photos/).)*
+### Presentation Deck
+- **Pitch Deck (`.pptx`):** [`ReGear_R7_Presentation.pptx`](ReGear_R7_Presentation.pptx)
 
 ---
 
