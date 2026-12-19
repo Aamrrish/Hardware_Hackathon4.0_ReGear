@@ -55,7 +55,7 @@ Small DC geared motors (such as ubiquitous yellow **VIGOR BO** gearbox motors us
 | :--- | :--- | :--- |
 | **ESP32-C3 Firmware & Simulator** | [`software/R7-Hour1/`](software/R7-Hour1/) | Arduino C++ firmware (`R7Controller`), offline 3D simulator, commissioning UI & tests |
 | **R7 Studio & Roadmap** | [`software/R7-Studio/`](software/R7-Studio/) · [`software/R7-roadmap/`](software/R7-roadmap/) | Studio controller UI, reachability study & ROS 2 plan |
-| **FirmGen Exported Chat** | [`firmgen/chat-export/`](firmgen/chat-export/) | *(Add exported FirmGen chat file before final push)* |
+| **FirmGen Exported Chat** | [`firmgen/chat-export/FirmGen-Chat-Export.html`](firmgen/chat-export/FirmGen-Chat-Export.html) | Exported CraftifAI / FirmGen firmware generation chat (`224 KB`) |
 | **FirmGen Task List Screenshots** | [`firmgen/screenshots/`](firmgen/screenshots/) | *(Add FirmGen plan & iteration screenshots before final push)* |
 | **Full Engineering Documentation** | [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md) | Deep-dive on mechanics, assembly traps, PCB & software |
 
@@ -115,7 +115,9 @@ Small DC geared motors (such as ubiquitous yellow **VIGOR BO** gearbox motors us
 
 ## 6. FirmGen Task List Screenshots (CraftifAI)
 
-> **Before final submission:** Add your FirmGen plan & iteration screenshots into [`firmgen/screenshots/`](firmgen/screenshots/) and export your FirmGen chat into [`firmgen/chat-export/`](firmgen/chat-export/), then embed them below:
+- **Exported FirmGen Chat:** [`firmgen/chat-export/FirmGen-Chat-Export.html`](firmgen/chat-export/FirmGen-Chat-Export.html)
+
+> **Before final submission:** Add your FirmGen plan & iteration screenshots into [`firmgen/screenshots/`](firmgen/screenshots/), then uncomment them below:
 
 ```markdown
 <!-- Uncomment after dropping your screenshots into firmgen/screenshots/ -->
